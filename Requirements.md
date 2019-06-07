@@ -1,5 +1,3 @@
-# Requirements
-
 These requirements have been harvested from a number of places. Obviously a lot
 are informed by our current build system: [FCM].
 
