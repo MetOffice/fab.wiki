@@ -1,3 +1,5 @@
+..  _fab_glossary:
+
 These definitions are provided to ensure that everyone working on the project
 means the same thing when they use a term.
 
