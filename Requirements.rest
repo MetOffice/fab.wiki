@@ -179,8 +179,8 @@ are complete.
       1. Support all program units: Program, Subroutine, Function, Module
          and Submodule.
 
-   2. C 1999
-   3. C++ 2003
+   2. C 2018
+   3. C++ 2017
 
 5. Building is a directed acyclic graph(DAG) of tasks
 
@@ -191,8 +191,9 @@ are complete.
          Preprocessing which could generate new dependencies
          (e.g. #including source) will need to be done. Where it cannot inject
          new dependencies there is no need to perform it prior to analysis.
-      3. Recognise that `bind(c)` in Fortran creates a dependency on an object
-         created from a C source file.
+      3. Recognise that `bind(c)` in Fortran creates a dependency on an a
+         symbol in an object or library file. These files may be created by a
+         wide verity of compilers including C/C++.
 
    2. A task shall be any transformation which:
 
@@ -201,6 +202,7 @@ are complete.
 
          1. PSyclone
          2. pFUnit
+         3. User defined
 
    3. Ability to visualise the graph, to assist with debugging/development
    4. There may be multiple versions of a task output. e.g. MPI vs. serial,
@@ -214,6 +216,10 @@ are complete.
 
 6. Support the building of all or a subset of end products:
 
+   3. Anything which is the product of a transformation may be an end product.
+
+      1. May be specified individually or as "everything in this directory."
+
    1. Executables
 
       1. These may be automatically discovered from the source.
@@ -221,6 +227,12 @@ are complete.
    2. Libraries
 
       1. Static or dynamic (or both!)
+      2. When producing Fortran libraries a set of module files will also be
+         produced. These should be made available alongside the library.
+
+         1. A mechanism should be provided to allow a distinction between API
+            and non-API modules. Non-API modules not being made available with
+            the library.
 
 7. Execute compiled products as part of the build, e.g. unit tests.
 8. Make use of temporary storage (e.g. RAM disc) for intermediate files.
@@ -280,7 +292,8 @@ are complete.
 13. Support tools (e.g. profiling) which "wrap" the compiler.
     (e.g. proftool -profargs ifort -compargs)
 14. Build Fortran module files only in the first phase obeying dependency
-    information. In the second phase build objects in parallel in any order.
+    information. In the second phase object files are built in parallel in any
+    order.
 15. Store intermediate files in a compressed archive.
 16. Support cache of intermediate files to speed building.
 
@@ -353,14 +366,12 @@ Items are unordered, they tend to describe things which are always true.
     by both build system developers and users.
 18. Compile and link have different dependencies. e.g. Fortran source depends
     on module files while link requires object and library files.
-19. When producing Fortran libraries a set of module files will also be
-    produced. These should be made available alongside the library.
-20. Tasks shall be implemented such that it is easy to add additional ones
+19. Tasks shall be implemented such that it is easy to add additional ones
     either by build system developers or users.
-21. Recently a module system similar to Fortran's was accepted into the next
+20. Recently a module system similar to Fortran's was accepted into the next
     version of the C++ standard. This can not be supported immediately but
     the implementation must not prevent it in the future.
-22. Persistent data shall be stored in a compressed archive where it makes
+21. Persistent data shall be stored in a compressed archive where it makes
     sense to do so.
 
 
@@ -374,12 +385,13 @@ Sorted into priority order.
    determining rebuild. A change to the object file does not affect the
    ABI.
 3. Trigger incremental rebuild from external dependencies.
-4. Integrate with IDEs.
-5. Source generation of Fortran interfaces for `extern "C"` functions and C
+4. Support an "install" step which places build products in a final location.
+5. Integrate with IDEs.
+6. Source generation of Fortran interfaces for `extern "C"` functions and C
    header files for `bind(c)` procedures.
-6. Support use through GUIs such as Jupyter notebooks.
-7. Support for C++20 modules.
-8. Support for legacy FCM features
+7. Support use through GUIs such as Jupyter notebooks.
+8. Support for C++20 modules.
+9. Support for legacy FCM features
 
    1. Interface files
    2. "Depends on" comments
