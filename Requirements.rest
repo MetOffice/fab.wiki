@@ -202,14 +202,15 @@ are complete.
          1. PSyclone
          2. pFUnit
 
-   3. There may be multiple versions of a task output. e.g. MPI vs. serial,
+   3. Ability to visualise the graph, to assist with debugging/development
+   4. There may be multiple versions of a task output. e.g. MPI vs. serial,
       Static vs dynamic libraries, different build options.
 
-   4. Detect circular dependencies.
-   5. Detect missing dependencies.
-   6. Detect duplicate implementations, i.e. same program unit symbol with
+   5. Detect circular dependencies.
+   6. Detect missing dependencies.
+   7. Detect duplicate implementations, i.e. same program unit symbol with
       multiple implementations.
-   7. Only source required to build the end products shall be compiled.
+   8. Only source required to build the end products shall be compiled.
 
 6. Support the building of all or a subset of end products:
 
