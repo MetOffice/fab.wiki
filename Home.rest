@@ -1,13 +1,25 @@
 Fab Wiki
 ========
 
-This wiki will be used for developing documentation not held in the source. In particular things like requirements and design.
+Project documentation is maintained in this wiki.
 
-It will also be used for any project planning which isn't supported by issues.
+Technical
+~~~~~~~~~
+
+Information relating to the doing of the project.
+
+ * A Glossary_ is provided to ensure we are all singing from the same hyme
+   sheet.
+ * The project's Requirements_ so we know what we're trying to build.
+
+Management
+~~~~~~~~~~
+
+Information relating to the running of the project.
 
 What's In a Name?
 ~~~~~~~~~~~~~~~~~
 
 The name "Fab" was chosen as a contraction of "fabricate". It is not an acronym.
 
-It was chosen as it is short, therefore quick to type.
+It was chosen as it is short, therefore quick to type. It's also kind of funky.
