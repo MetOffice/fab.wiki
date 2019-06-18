@@ -8,9 +8,12 @@ Technical
 
 Information relating to the doing of the project.
 
- * A Glossary_ is provided to ensure we are all singing from the same hyme
-   sheet.
- * The project's Requirements_ so we know what we're trying to build.
+- A glossary_ is provided to ensure we are all singing from the same hyme
+  sheet.
+- The project's requirements_ so we know what we're trying to build.
+
+.. glossary: Glossary.rest
+.. requirements: Requirements.rest
 
 Management
 ~~~~~~~~~~
