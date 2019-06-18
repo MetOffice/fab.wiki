@@ -12,8 +12,8 @@ Information relating to the doing of the project.
   sheet.
 - The project's requirements_ so we know what we're trying to build.
 
-.. _glossary: Glossary.rest
-.. _requirements: Requirements.rest
+.. _glossary: Glossary
+.. _requirements: Requirements
 
 Management
 ~~~~~~~~~~
