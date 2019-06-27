@@ -20,6 +20,10 @@ Final
 Initial
   A process which produces artifacts only. No artifacts are consumed.
 
+Product
+  An artifact produced by a final process. Something the user is expecting to
+  get from the build system.
+
 Transformation
   A process which takes one or more artifacts and produces one or more
   artifacts.
