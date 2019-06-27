@@ -39,15 +39,16 @@ are complete.
       1. If the project is presented in a certain form and does not require
          complex rules the tool shall infer what to do.
 
-2. A single source tree shall be synthesised from multiple sources
+2. A single source tree shall be synthesised from multiple trees
 
    1. The resulting source tree must be suitable for the build system to
       operate on.
    2. Filename uniqueness must be preserved using a namespace scheme.
    3. It shall be possible to install the resulting tree to a remote file
       system.
+   4. Extracted source may contain further configuration for the extract system.
 
-3. Extract source from a variety of repositories:
+3. Extract and merge source from a variety of locations:
 
    1. Local file system
    2. Subversion VCS
@@ -184,7 +185,7 @@ are complete.
       need to be done prior to analysis.
    7. Recognise that `bind(c)` in Fortran creates a dependency on an a
       symbol in an object or library file. These files may be created by a
-      wide verity of compilers including C/C++.
+      wide variety of compilers including C/C++.
 
 4. Support the building of all or a subset of end products:
 
@@ -200,12 +201,11 @@ are complete.
    4. Libraries
 
       1. Static or dynamic (or both!)
-      2. When producing Fortran libraries a set of module files will also be
-         produced. These should be made available alongside the library.
+      2. Collate additional files needed when compiling against the library.
+         Note that only those relating to the intended API should be exposed.
 
-         1. A mechanism should be provided to allow a distinction between API
-            and non-API modules. Non-API modules not being made available with
-            the library.
+         1. C header files
+         2. Fortran module files
 
 5. Execute compiled products as part of the build,
    e.g. unit tests, source generators.
@@ -220,7 +220,7 @@ are complete.
    4. Generated source
 
 9. Only sources which have changed or things which depend on rebuilt
-   intermediates should be rebuilt.
+   intermediates (including configuration) should be rebuilt.
 
    1. This may be disabled for a full rebuild.
 
@@ -234,7 +234,7 @@ are complete.
        4. Per directory
        5. Per source file
 
-    2. Tasks
+    2. Options for tasks include
 
        1. Preprocessor
 
@@ -244,10 +244,9 @@ are complete.
 
           1. Per compiler version
           2. Directory for Fortran module files
-          3. Directory for C header files
-          4. Debug
-          5. Optimisation
-          6. Features
+          3. Debug
+          4. Optimisation
+          5. Features
 
              1. OpenMP
              2. OpenAcc
@@ -342,10 +341,8 @@ Items are unordered, they tend to describe things which are always true.
 
 11. It shall be easy to add support for new language source code for both
     build system developers and users.
-12. The source may be presented as multiple separate trees. i.e. sharing no
-    common parent directory.
-13. Different dependency trees may pertain for compilation and linking.
-14. A task shall be any transformation which:
+12. Different dependency trees may pertain for compilation and linking.
+13. A task shall be any transformation which:
 
     1. Takes zero or more inputs and produces zero or more outputs.
     2. Shall include compilation, linking and various source generators
@@ -354,24 +351,24 @@ Items are unordered, they tend to describe things which are always true.
        2. pFUnit
        3. User defined
 
-16. Libraries may be intermediate as well as end-product.
-17. More than one Fortran module may appear in a single source file.
-18. When handling inclusions such as C header files or Fortran `include`,
+14. Libraries may be intermediate as well as end-product.
+15. More than one Fortran module may appear in a single source file.
+16. When handling inclusions such as C header files or Fortran `include`,
     support must be provided for cascading inclusions.
-19. Detecting changes to source files should utilise a hash rather than "last
+17. Detecting changes to source files should utilise a hash rather than "last
     write" timestamp.
-20. Products should depend on their configuration as well as their source
+18. Products should depend on their configuration as well as their source
     and prerequisites.
-21. Dependency analysis must be extendable with new dependency relationships
+19. Dependency analysis must be extendable with new dependency relationships
     by both build system developers and users.
-22. Compile and link have different dependencies. e.g. Fortran source depends
+20. Compile and link have different dependencies. e.g. Fortran source depends
     on module files while link requires object and library files.
-23. Tasks shall be implemented such that it is easy to add additional ones
+21. Tasks shall be implemented such that it is easy to add additional ones
     either by build system developers or users.
-24. Recently a module system similar to Fortran's was accepted into the next
+22. Recently a module system similar to Fortran's was accepted into the next
     version of the C++ standard. This can not be supported immediately but
     the implementation must not prevent it in the future.
-25. Persistent data shall be stored in a compressed archive where it makes
+23. Persistent data shall be stored in a compressed archive where it makes
     sense to do so.
 
 
