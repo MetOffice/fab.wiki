@@ -8,8 +8,7 @@ Technical
 
 Information relating to the doing of the project.
 
-- A glossary_ is provided to ensure we are all singing from the same hyme
-  sheet.
+- A glossary_ is provided to ensure that when we use a term we mean the same thing.
 - The paper evaluating_ existing solutions which lead to the Fab project.
 - The project's requirements_ so we know what we're trying to build.
 
@@ -25,6 +24,7 @@ Information relating to the running of the project.
 What's In a Name?
 ~~~~~~~~~~~~~~~~~
 
-The name "Fab" was chosen as a contraction of "fabricate". It is not an acronym.
+The name "Fab" is a contraction of "fabricate". It is not an acronym.
 
-It was chosen as it is short, therefore quick to type. It's also kind of funky.
+It was chosen as it is short, therefore quick to type. The fact that it is fun
+doesn't hurt.
