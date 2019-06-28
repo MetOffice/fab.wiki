@@ -229,9 +229,9 @@ are complete.
    4. Generated source
 
 10. Only sources which have changed or things which depend on rebuilt
-   intermediates (including configuration) should be rebuilt.
+    intermediates (including configuration) should be rebuilt.
 
-   1. This may be disabled for a full rebuild.
+    1. This may be disabled for a full rebuild.
 
 11. Support task options
 
