@@ -1,0 +1,35 @@
+Since at its heart the task performed by the build system can naturally be 
+represented by a DAG (Directed Acyclic Graph), we may be able to make use of 
+an existing module/library for constructing and executing a DAG. These type
+of tools are somewhat interchangably referred to as "DAG Libraries", 
+"Work/Task Schedulers", "Pipeline toolkits", "ETL Workflow Managers" 
+(Extract, transform, load) and various other permutations and variations of
+similar or related words. The overlap in terms seems to come from the fact 
+that a DAG is a good model for most logical workflows where a series of tasks 
+need to be executed.
+
+Spoiled for choice
+~~~~~~~~~~~~~~~~~~
+
+Even based on the most cursory bit of research online it is immediately 
+surprising just how many of these type of libraries already exist. It makes
+sense that such a common type of problem would be relatively mature and well
+covered, but one quickly realises that almost every reasonably large online
+service seems to have written their own DAG library:
+
+ * Airflow (AirBnb)
+ * Pinball (Pinterest)
+ * Luigi (Spotify)
+ * Suro (Netflix)
+ * Cadence (Uber)
+ * Azkaban (LinkedIn)
+ * MaaT (Alibaba)
+
+The above isn't even close to an exhaustive list. Once you also include the
+numerous other efforts by smaller scale teams and individuals it is really
+rather shocking how many implementations there are. Fortunately we can trim
+down this pool significantly because we know our intention is to write Fab in
+Python. Restricting ourselves leaves 
+
+
+
