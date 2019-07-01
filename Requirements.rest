@@ -207,24 +207,33 @@ are complete.
          1. C header files
          2. Fortran module files
 
-5. Execute compiled products as part of the build,
+5. Support performing additional actions upon completion of the build and/or
+   other intermediate stages of the build.
+   
+   1. Installation of final product/s
+   2. Preserving intermediates from temporary build locations
+
+      1. This may include files produced by a profiling tool or other 
+         debugging/diagnostic features of (e.g.) the compiler
+
+6. Execute compiled products as part of the build,
    e.g. unit tests, source generators.
-6. Support the ability for tasks to output multiple versions. e.g. MPI vs.
+7. Support the ability for tasks to output multiple versions. e.g. MPI vs.
    serial, Static vs dynamic libraries or different build options.
-7. Make use of temporary storage (e.g. RAM disc) for intermediate files.
-8. Intermediate products shall be retained to speed compilation.
+8. Make use of temporary storage (e.g. RAM disc) for intermediate files.
+9. Intermediate products shall be retained to speed compilation.
 
    1. Object files
    2. (Fortran) Module files
    3. Intermediate libraries
    4. Generated source
 
-9. Only sources which have changed or things which depend on rebuilt
-   intermediates (including configuration) should be rebuilt.
+10. Only sources which have changed or things which depend on rebuilt
+    intermediates (including configuration) should be rebuilt.
 
-   1. This may be disabled for a full rebuild.
+    1. This may be disabled for a full rebuild.
 
-10. Support task options
+11. Support task options
 
     1. Hierarchy of scope
 
@@ -262,25 +271,25 @@ are complete.
              1. OpenMP
              2. OpenAcc
 
-11. Parallelise for performance
+12. Parallelise for performance
 
     1. Preprocessing
     2. Dependency analysis
     3. Compile
 
-12. Support tools (e.g. profiling) which "wrap" the compiler.
+13. Support tools (e.g. profiling) which "wrap" the compiler.
     (e.g. proftool -profargs ifort -compargs)
-13. Build Fortran module files only in the first phase obeying dependency
+14. Build Fortran module files only in the first phase obeying dependency
     information. In the second phase object files are built in parallel in any
     order.
-14. Store intermediate files in a compressed archive.
-15. Support cache of intermediate files to speed building.
+15. Store intermediate files in a compressed archive.
+16. Support cache of intermediate files to speed building.
 
     1. Only use cached intermediate if its prerequisites have not changed.
        i.e. source file, module file and configuration
     2. Multiple caches may be available.
 
-16. When dispatching tasks prefer those which took a long time in the previous
+17. When dispatching tasks prefer those which took a long time in the previous
     run.
 
     1. Only works for parallel tasks
@@ -382,13 +391,12 @@ Sorted into priority order.
    determining rebuild. A change to the object file does not affect the
    ABI.
 3. Trigger incremental rebuild from external dependencies.
-4. Support an "install" step which places build products in a final location.
-5. Integrate with IDEs.
-6. Source generation of Fortran interfaces for `extern "C"` functions and C
+4. Integrate with IDEs.
+5. Source generation of Fortran interfaces for `extern "C"` functions and C
    header files for `bind(c)` procedures.
-7. Support use through GUIs such as Jupyter notebooks.
-8. Support for C++20 modules.
-9. Support for legacy FCM features
+6. Support use through GUIs such as Jupyter notebooks.
+7. Support for C++20 modules.
+8. Support for legacy FCM features
 
    1. Interface files
    2. "Depends on" comments
