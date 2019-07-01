@@ -11,10 +11,12 @@ Information relating to the doing of the project.
 - A glossary_ is provided to ensure that when we use a term we mean the same thing.
 - The paper evaluating_ existing solutions which lead to the Fab project.
 - The project's requirements_ so we know what we're trying to build.
+- Initial thoughts regarding options_ for implementing the build graph.
 
 .. _glossary: Glossary
 .. _evaluating: Evaluation
 .. _requirements: Requirements
+.. _options: GraphImplementationOptions
 
 Management
 ~~~~~~~~~~
