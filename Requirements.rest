@@ -1,7 +1,6 @@
-These requirements have been harvested from a number of places. Obviously a lot
-are informed by our current build system: FCM_.
+These requirements have been harvested from a number of places. Obviously much is informed by our current build system: FCM_.
 
-The bulk come from a previous project to evaluate the existing build systems
+The bulk come from a previous project to evaluate_ the existing build systems
 as potential replacements to FCM_. These have been extended and clarified for
 this document. Furthermore they have been separated into functional and
 technical requirements, then ranked by priority.
@@ -11,6 +10,7 @@ extraction and build into separate tools. Thus separate sets of requirements
 are presented here.
 
 .. _FCM: https://github.com/METOMI/FCM
+.. _evaluate: Evaluation
 
 This is a living document and will be updated as new requirements become
 apparent and existing ones become obsolete.
