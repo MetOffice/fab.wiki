@@ -12,8 +12,7 @@ are presented here.
 .. _FCM: https://github.com/METOMI/FCM
 .. _evaluate: Evaluation
 
-This is a living document and will be updated as new requirements become
-apparent and existing ones become obsolete.
+This is a living document and will be updated periodically by the project team & board to account for emerging or obsolete requirements.
 
 
 Extract System
