@@ -1,11 +1,11 @@
 Since at its heart the task performed by the build system can naturally be 
 represented by a DAG (Directed Acyclic Graph), we may be able to make use of 
 an existing module/library for constructing and executing a DAG. These type
-of tools are somewhat interchangably referred to as "DAG Libraries", 
-"Work/Task Schedulers", "Pipeline toolkits", "ETL Workflow Managers" 
+of tools are somewhat interchangeably referred to as "DAG Libraries", 
+"Work/Task Schedulers", "Pipeline tool-kits", "ETL Work-flow Managers" 
 (Extract, transform, load) and various other permutations and variations of
 similar or related words. The overlap in terms seems to come from the fact 
-that a DAG is a good model for most logical workflows where a series of tasks 
+that a DAG is a good model for most logical work-flows where a series of tasks 
 need to be executed.
 
 Spoiled for choice
@@ -55,7 +55,7 @@ there are 2 broad
 `use cases for Dask <http://docs.dask.org/en/latest/use-cases.html>`_.
 
 Examination of the way in which the DAG is specified felt like it may be rather 
-unweildy for the large set of tasks we expect the build system to require. 
+unwieldy for the large set of tasks we expect the build system to require. 
 Dask essentially uses a series of nested dictionaries to define the DAG (see 
 this `simple example <http://docs.dask.org/en/latest/graphs.html>`_ or
 this `more 
@@ -74,12 +74,12 @@ terminology) and "targets" (artifacts for Fab).  The syntax seems clear and
 like it would be able to do what we need it to; 
 `this example <https://luigi.readthedocs.io/en/stable/workflows.html>`_ gives a 
 good overview.  Along with the means to run the graph it comes with nice
-builtin visualisation tools that allow the graph and status of the tasks to be
+built-in visualisation tools that allow the graph and status of the tasks to be
 monitored in a web-browser based GUI.  The developers also provide a list of
 what they consider the `limitations of Luigi 
 <https://luigi.readthedocs.io/en/stable/design_and_limitations.html>`_. Reading
 the limitations the only thing that could be of concern is their worries about
-scaling beyone tens of thousands of jobs; it's likely that we would need a high
+scaling beyond tens of thousands of jobs; it's likely that we would need a high
 number of jobs when dealing with models on the scale of the UM/LFRic, so this 
 is something we would have to monitor carefully.
 
@@ -100,7 +100,7 @@ to "pass down" the dependency information through several levels of dependent
 Tasks quickly becomes cumbersome). Looking at some examples of how Luigi is 
 used within Spotify showed that typically the operations it is used for are 
 often date/time based (e.g. "Update the most-played artists list for 
-todays date") and as a result the constructor Parameter passed to each Task used
+today's date") and as a result the constructor Parameter passed to each Task used
 to perform this operation was the date.
 
 After thinking about this some more two fairly fundamental problems emerged when
@@ -122,6 +122,16 @@ talked about how it's possible that some transforms may need to be performed
 *before* the dependency analysis (and it's also possible that analysing 
 dependencies may itself *be* a transform someday). This doesn't lend itself 
 very well to an implementation where everything is determined ahead of time. 
+
+Airflow
+-------
+
+Apache Airflow is another popular DAG library, with a fairly similar set of
+features to Luigi but a different implementation. Based on reading the examples
+and documentation it seems as though Airflow will have the same broad set of
+difficulties for use as part of Fab. However in case it is illuminating we
+will still attempt to implement the same example case using Airflow (this is 
+not currently complete but will follow).
 
 
 Conclusions
@@ -145,7 +155,7 @@ may be quite different from the approaches seen here. Our thoughts when
 discussing this issue more were that perhaps Fab would be more suited to an
 approach where tasks are submitted via a queue/stack as needed. If we could
 write a set of methods where the dependency tree/graph is traversed as 
-*part of the running workflow*, rather than requiring construction of the 
+*part of the running work-flow*, rather than requiring construction of the 
 entire DAG up-front, we would have the required flexibility as well as perhaps
 some good options for optimisations. Doing this wouldn't preclude us from
 visualising the graph either; we would just have to do it at the *end* of the
