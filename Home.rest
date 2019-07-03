@@ -9,11 +9,13 @@ Information relating to the doing of the project.
   thing.
 - The paper evaluating_ existing solutions which lead to the Fab project.
 - The project's requirements_ so we know what we're trying to build.
+- Investigative work assessing usage of `DAG libraries`_.
 - Initial thoughts regarding options_ for implementing the build graph.
 
 .. _glossary: Glossary
 .. _evaluating: FutureExascaleFortranBuildSystem
 .. _requirements: Requirements
+.. _DAG libraries: InvestigatingComponents/DagLibraries
 .. _options: GraphImplementationOptions
 
 Management
