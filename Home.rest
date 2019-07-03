@@ -1,6 +1,3 @@
-Fab Wiki
-========
-
 Project documentation is maintained in this wiki.
 
 Technical
@@ -8,13 +5,14 @@ Technical
 
 Information relating to the doing of the project.
 
-- A glossary_ is provided to ensure that when we use a term we mean the same thing.
+- A glossary_ is provided to ensure that when we use a term we mean the same
+  thing.
 - The paper evaluating_ existing solutions which lead to the Fab project.
 - The project's requirements_ so we know what we're trying to build.
 - Initial thoughts regarding options_ for implementing the build graph.
 
 .. _glossary: Glossary
-.. _evaluating: Evaluation
+.. _evaluating: FutureExascaleFortranBuildSystem
 .. _requirements: Requirements
 .. _options: GraphImplementationOptions
 
@@ -26,7 +24,8 @@ Information relating to the running of the project.
 What's In a Name?
 ~~~~~~~~~~~~~~~~~
 
-The name "Fab" is a contraction of "fabricate". It is not an acronym.
+The name "Fab" is a contraction of "fabricate" and is pronounced "fab". It is
+not an acronym.
 
-It was chosen as it is short, therefore quick to type. The fact that it is fun
-doesn't hurt.
+Reasons for choosing it include it being short and therefore quick to type.
+The fact that it is fun doesn't hurt either.

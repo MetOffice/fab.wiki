@@ -1,6 +1,3 @@
-Approaches to Implementing the Graph
-====================================
-
 The building of source code into a final product is a directed acyclic graph
 of transformations. However that graph need not be implemented, it may be
 implied.

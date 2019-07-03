@@ -1,6 +1,3 @@
-Future Exascale Fortran Build System
-====================================
-
 Paul Cresswell, David Davies, Matthew Hambley, Matt Shin and Stuart Whitehouse
 
 Introduction
