@@ -15,7 +15,7 @@ Information relating to the doing of the project.
 .. _glossary: Glossary
 .. _evaluating: FutureExascaleFortranBuildSystem
 .. _requirements: Requirements
-.. _DAG libraries: InvestigatingComponents/DagLibraries
+.. _DAG libraries: DagLibraries
 .. _options: GraphImplementationOptions
 
 Management
