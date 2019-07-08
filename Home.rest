@@ -11,12 +11,14 @@ Information relating to the doing of the project.
 - The project's requirements_ so we know what we're trying to build.
 - Investigative work assessing usage of `DAG libraries`_.
 - Initial thoughts regarding options_ for implementing the build graph.
+- At some point the tool will need a `user interface`_.
 
 .. _glossary: Glossary
 .. _evaluating: FutureExascaleFortranBuildSystem
 .. _requirements: Requirements
 .. _DAG libraries: DagLibraries
 .. _options: GraphImplementationOptions
+.. _user interface: DesignUI
 
 Management
 ~~~~~~~~~~
