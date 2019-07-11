@@ -209,7 +209,7 @@ are complete.
 5. Allow intermediate artefacts to be replaced with hand written versions.
 
    1. This implies that the task which would normally create them is not run.
-   2. The user should be aware that this mechanisms is not for permanently
+   2. The user should be aware that this mechanism is not for permanent
       use. Rather it should be an interim solution to overcome an
       immediate problem.
 
