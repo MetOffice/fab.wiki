@@ -32,3 +32,15 @@ Rather than using a queue we could handle this prerequisites problem by storing 
 
 Although this approach makes resolving the final task order pretty easy building the graph is potentially quite fraught.
 Which is why we discounted it as an idea in the first place. It is always available for reconsideration though.
+
+### Split the queue
+
+The queue could be split in two to give a queue which holds only runable tasks and another which holds tasks waiting to be scheduled. The logic for working out which tasks are ready to run is moved to this first queue.
+
+This approach provides no improvement in performance. It is still necessary to poll through the scheduling queue however it does neetly separate the two functions.
+
+### Hold waiting to run
+
+Following on from the previous "splitting the queue" idea, instead of a queue a map between dependent files and tasks could be used. This would be an n-way map in that a task can be waiting on multiple files and a file can be waited on by multiple tasks. The mapping is file to task though.
+
+In this scenario, when a file becomes available it is dereferenced through the map to find out what is waiting for it. These references are then removed from the map and each task scrutinised to determined how many other files it is waiting for. If the answer is "none" then it is ready to run and is popped on the running queue.
