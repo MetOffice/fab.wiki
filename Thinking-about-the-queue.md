@@ -27,3 +27,8 @@ When a task completes it returns the files it has generated. The queue manager h
 The advantage here is obviously the lack of a full queue scan for each completed task. This approach will also work nicely with multiple worker threads. The down side is that it may not be quite as clean a design from an encapsulation point of view. I would argue that it is not as bad as all that since the task is still responsible for knowing if it can run (the list of prerequisites) just not of making the decission of if it will run.
 
 ### Not a queue
+
+Rather than using a queue we could handle this prerequisites problem by storing an actual task graph in memory. Then it becomes a matter of traversing the graph. It has to be done "backwards" in that the final link tasks will be far fewer than the mesh of interdependent compile tasks.
+
+Although this approach makes resolving the final task order pretty easy building the graph is potentially quite fraught.
+Which is why we discounted it as an idea in the first place. It is always available for reconsideration though.
