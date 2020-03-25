@@ -14,6 +14,10 @@ There are a number of potential solutions to tracking whether a task is fit to r
 
 ### The task knows
 
+In this model a completing task returns any generated files to the queue manager. The queue manager then runs the length of the queue offering these to all waiting tasks in turn. If the task is waiting for that file it ticks it as "ready". Then when the queue managaer gets to a particular task as a candidate for execution it already knows if it can run or not.
+
+This model has good OO qualities of encapsulation. The task knows itself whether it can run or not so the queue manager does not need to concern itself with that logic. The down side is that each completed task involves a scan of the whole queue. This is likely to be complicated by the addition of multiple task running threads which we expect to implement at some point.
+
 ### Scoreboard
 
 ### Not a queue
