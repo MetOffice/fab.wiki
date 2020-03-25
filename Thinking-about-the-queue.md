@@ -18,6 +18,12 @@ In this model a completing task returns any generated files to the queue manager
 
 This model has good OO qualities of encapsulation. The task knows itself whether it can run or not so the queue manager does not need to concern itself with that logic. The down side is that each completed task involves a scan of the whole queue. This is likely to be complicated by the addition of multiple task running threads which we expect to implement at some point.
 
-### Scoreboard
+### Randeveaux
+
+In this approach both the queue manager and the tasks meet at an agreed location to swap information. It has sometimes been referred to (by me) as the "Scoreboard" method.
+
+When a task completes it returns the files it has generated. The queue manager hands these off to the "scoreboard" which notes them as created. Then, when a task is being considered for execution, the queue manager asks it for its prerequisites and compares those with what's on the scoreboard. If they are all present then you can go ahead and run the task, otherwise it is popped back on the queue.
+
+The advantage here is obviously the lack of a full queue scan for each completed task. This approach will also work nicely with multiple worker threads. The down side is that it may not be quite as clean a design from an encapsulation point of view. I would argue that it is not as bad as all that since the task is still responsible for knowing if it can run (the list of prerequisites) just not of making the decission of if it will run.
 
 ### Not a queue
