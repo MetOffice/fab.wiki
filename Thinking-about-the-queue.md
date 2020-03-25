@@ -18,7 +18,7 @@ In this model a completing task returns any generated files to the queue manager
 
 This model has good OO qualities of encapsulation. The task knows itself whether it can run or not so the queue manager does not need to concern itself with that logic. The down side is that each completed task involves a scan of the whole queue. This is likely to be complicated by the addition of multiple task running threads which we expect to implement at some point.
 
-### Randeveaux
+### Randezveaux
 
 In this approach both the queue manager and the tasks meet at an agreed location to swap information. It has sometimes been referred to (by me) as the "Scoreboard" method.
 
