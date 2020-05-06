@@ -6,6 +6,7 @@
 * Steve Mullerworth (Met Office) - LFRic stakeholder
 * Matt Shin (Met Office) - fcm-make stakeholder
 * Keir Bovis (Met Office) - NGMS stakeholder 
+* Douglas Boyd (Met Office) - UM Partnerships stakeholder
 
 ## Project Team
 
@@ -21,7 +22,7 @@ Here we list the main stakeholders in Fab and their nominal representatives. All
 * NGMS programme - Keir Bovis (PB)
 * LFRic project - Steve Mullerworth (PB)
 * UM project - Richard Gilham (PB)
-* UM partnerships - Douglas Boyd (invited as per action from Feb project board meeting)
+* UM partnerships - Douglas Boyd (PB)
 * Weather Science IT management - Glenn Greed (PB)
 * Climate Science IT management - Adrian Hines (made aware of PB documents)
 * UM System Team - Richard Gilham (PB)
