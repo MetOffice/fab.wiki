@@ -6,15 +6,33 @@ Early phases of the project occurred prior to this github project being set up a
 
 Phases are documented in reverse order to keep newer information at the top.
 
+Placeholders for future phases:
+* Phase 4- building the feature set (Autumn 2020)
+* Phase 5- towards building UM and LFRic (Spring 2021)
+
 ***
-## Phase 3
+## Phase 3 (April 2020 - July 2020)
 
 ### Overview & deliverables
+This stage will work on consolidation of the Fab architecture and prepare the ecosystem for opening out to a wider developer pool in later phases
+
+* Update the project Working Practices so as to allow Fab development to be opened up to selected collaborators at the end of the stage
+* Demonstration of a prototype extraction tool able to fetch from a MOSRS repository using an extensible architecture
+* Demonstration of an extension of the Fab infrastructure to support C code
+* Demonstration of an extensible Fab configuration file to enable flexible control of build options
+* Demonstrate support for a second Fortran compiler _(stretch)_
+
+
+### Resources
+
+* Project management- 0.1 FTE Met Office Scientific Systems Manager
+* Project team - 3 x 0.5 FTE Met Office Scientific Software Engineers
 
 ### Reports
+To follow
 
 ***
-## Phase 2 (to April 2020)
+## Phase 2 (Nov 2019 to March 2020)
 
 ### Overview & deliverables
 This stage will focus on writing code. The work done in phase 1 identified some core functionalities and these need to be shown to be tractable. These are expected to be: 
@@ -27,7 +45,12 @@ This stage will focus on writing code. The work done in phase 1 identified some 
 
 Additionally, the project documents will be moved over to the Fab github. This matches the long-standing and well-regarded practice on the MOSRS such as the UM and LFRic.
 
+### Resources
+
+* Project management- 0.1 FTE Met Office Scientific Systems Manager
+* Project team - 3 x 0.5 FTE Met Office Scientific Software Engineers
+
 ### Reports
 * [Phase 2 technical report](../End-of-Phase-2-Technical-Report)
-* [Phase 2 hightlight report](Phase-2-Highlight-Report)
+* [Phase 2 highlight report](Phase-2-Highlight-Report)
 
