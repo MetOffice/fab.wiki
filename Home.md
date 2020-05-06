@@ -23,7 +23,13 @@ Information relating to the doing of the project.
 Management
 ~~~~~~~~~~
 
-Information relating to the running of the project.
+Fab is managed using 'just enough' project management, using project management devices that are useful and/or mandated by its parent programme.
+
+* Project Board documents
+* Stakeholder analysis
+* Risk/Issue log
+* Project plan (including highlight reports)
+
 
 What's In a Name?
 ~~~~~~~~~~~~~~~~~
