@@ -21,7 +21,7 @@ Here we list the main stakeholders in Fab and their nominal representatives. All
 * NGMS programme - Keir Bovis (PB)
 * LFRic project - Steve Mullerworth (PB)
 * UM project - Richard Gilham (PB)
-* UM partnerships - Douglas Boyd (currently informal but should be invited)
+* UM partnerships - Douglas Boyd (invited as per action from Feb project board meeting)
 * Weather Science IT management - Glenn Greed (PB)
 * Climate Science IT management - Adrian Hines (made aware of PB documents)
 * UM System Team - Richard Gilham (PB)
