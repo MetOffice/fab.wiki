@@ -72,7 +72,7 @@ Risks:
 * Urgency (if issuse) : 
 * Impact : Medium
 * Likelihood (if risk) : Low
-* Mitgation + Target Score : Fab is taking a cautious approach to using external libraries; writing in Python3 will ensure good availability of dependencies when they are used.
+* Mitgation + Target Score : Fab is taking a cautious approach to using external libraries; writing in Python3 will ensure good availability of dependencies when they are used. Target- at target
 * Review date : Dec-2020
 
 **Long term sustainability**
@@ -80,7 +80,7 @@ Risks:
 * Urgency (if issuse) : 
 * Impact : Medium
 * Likelihood (if risk) : Low
-* Mitgation + Target Score : Choice of python3 (as opposed to python2); python skills are widely available; design principles try to minimise decisions that introduce future limitations
+* Mitgation + Target Score : Choice of python3 (as opposed to python2); python skills are widely available; design principles try to minimise decisions that introduce future limitations. Target- at target
 * Review date : Dec-2020
 
 
