@@ -43,7 +43,45 @@ Risks:
 * Mitgation + Target Score : Pre-project work consulted widely with internal customers with good knowledge of existing and anticipated requirements of MO and collaborators' needs; collaborators are not mandated to use Fab; involvement of external parties will be phased in as project progresses. Target- at target
 * Review date : Dec-2020
 
-In progress
+**Collaborator delivery**
+* Impacts : Affect on time or quality
+* Urgency (if issuse) : 
+* Impact : Medium
+* Likelihood (if risk) : Low
+* Mitgation + Target Score : Historically, collaborators have not been great at delivering promised work; mitigation is to gradually phase in collaborator involvement as the project progresses. Target- at target
+* Review date : Dec-2020
+
+**Ill defined requirements**
+* Impacts : Affect time or quality
+* Urgency (if issuse) : 
+* Impact : Medium
+* Likelihood (if risk) : Low
+* Mitgation + Target Score : Requirements gathered pre-project were collected using a good selection of customers and stakeholders; keep requirements fixed during initial implementation of software to manage external influences; phased engagement with broader audience as project progresses. Target- at target
+ * Review date : Dec-2020
+
+**Software quality**
+* Impacts : Reliability issued for customers
+* Urgency (if issuse) : 
+* Impact : Low
+* Likelihood (if risk) : Low
+* Mitgation + Target Score : Using standard quality approaches (eg version control, documentation, testing); development during early stages limited to experienced MO developers using buddy reviewing; appropriate working practices will be formalised as project progresses to support engagement with wider developer community. Target- at target
+* Review date : Dec-2020
+
+**External software dependencies**
+* Impacts : Frequent breakages; stuck at old version; security
+* Urgency (if issuse) : 
+* Impact : Medium
+* Likelihood (if risk) : Low
+* Mitgation + Target Score : Fab is taking a cautious approach to using external libraries; writing in Python3 will ensure good availability of dependencies when they are used.
+* Review date : Dec-2020
+
+**Long term sustainability**
+* Impacts : Higher ongoing maintenance costs
+* Urgency (if issuse) : 
+* Impact : Medium
+* Likelihood (if risk) : Low
+* Mitgation + Target Score : Choice of python3 (as opposed to python2); python skills are widely available; design principles try to minimise decisions that introduce future limitations
+* Review date : Dec-2020
 
 
 ### Item template (ignore)
