@@ -22,7 +22,7 @@ The [risk and issue log](Risk-and-Issue-Log) has recently been reviewed.
 
 * Staff resourcing has been elevated to an issue to reflect reduced capacity due to COVID-19. Urgency is low and no mitigations can practically be implemented. 
   * There is a known resource challenge approaching in August, which may be mitigated by taking a 1 month pause, timed to occur at the end of phase 3. This is not crucial but is an easy welfare win.
-* Risks are all under control. The main one to watch is managing collaboreators as we approach the phase 4 (nominally from August 2020).
+* Risks are all under control. The main one to watch is managing collaborators as we approach the phase 4 (nominally from August 2020).
 
 ## Next Phase
 
