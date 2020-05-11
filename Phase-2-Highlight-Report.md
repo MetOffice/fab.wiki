@@ -14,7 +14,7 @@ The end of phase 2 is also marked by a move of project documentation to Github f
 
 ### What could be improved?
 
-* Care needed to ensure that differing levels of expertise are taken into account.
+* Ensure that support for developers is in place, especially with future prospect of a more diverse developer pool.
 
 ## Risks & Issues
 
