@@ -2,7 +2,7 @@
 
 * Glenn Green (Met Office) - Project Exec
 * Richard Gilham (Met Office) - Project Manager
-* Joe Mancell (Met Office) - Tech Lead
+* Steve Wardle (Met Office) - Tech Lead
 * Steve Mullerworth (Met Office) - LFRic stakeholder
 * Matt Shin (Met Office) - fcm-make stakeholder
 * Keir Bovis (Met Office) - NGMS stakeholder 
