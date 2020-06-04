@@ -16,6 +16,20 @@ This table is used to store information relating to the program units found in F
 
 Each program unit will depend on zero or more other program units. This information is captured in a table in which each record consists of a "dependor" and a "dependee".
 
+### C Symbol Table (Not yet on master)
+
+This table stores information relating to the symbols found in C source files.  Note that a symbol could be a C function, variable or typedef (if at file scope, and not declared "static").  The table consists of the symbol name and the file it was found in.
+
+An additional note for the future - when inter-operating with Fortran, this table can potentially contain entries added via Fortran source as well.  Anything declared in Fortran with `bind(C, name=this)` would constitute an entry in the C symbol table for the name "this" (and thus the containing Fortran source file can effectively appear in the prerequisite table if that interface is called from another C file)
+
+### C Prerequisite Table (Not yet on master)
+
+Each C function will depend on zero or more other symbols. This information is captured in a table in which each record consists of a "dependor" and a "dependee".
+
+### C/Fortran Mapping Table (Not yet on master)
+
+This table stores a mapping between the program unit in Fortran and the C Symbol name where `bind(C)` is used.
+
 ## Known issues
 
 There are a number of complications of which we are aware.
