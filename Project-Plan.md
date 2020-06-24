@@ -11,6 +11,7 @@ Placeholders for future phases:
 * Phase 5- towards building UM and LFRic (Spring 2021)
 
 (NB- plan for later phases to refer back to requirements)
+Critical path activities will be noted in bold.
 
 ***
 ## Phase 3 (April 2020 - July 2020)
