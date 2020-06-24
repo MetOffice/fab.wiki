@@ -43,7 +43,7 @@ Risks:
 * Mitgation + Target Score : Pre-project work consulted widely with internal customers with good knowledge of existing and anticipated requirements of MO and collaborators' needs; collaborators are not mandated to use Fab; involvement of external parties will be phased in as project progresses. Target- at target
 * Review date : Dec-2020
 
-**Collaborator delivery**
+**Collaborator delivery of promised developments**
 * Impacts : Affect on time or quality
 * Urgency (if issuse) : 
 * Impact : Medium
