@@ -10,6 +10,8 @@ Placeholders for future phases:
 * Phase 4- building the feature set (Autumn 2020)
 * Phase 5- towards building UM and LFRic (Spring 2021)
 
+(NB- plan for later phases to refer back to requirements)
+
 ***
 ## Phase 3 (April 2020 - July 2020)
 
