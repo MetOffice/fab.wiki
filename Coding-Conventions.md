@@ -26,3 +26,17 @@ Conversesly the first approach is very clear on the origin of things and there i
 Matthew says:
   > I tend to use the full import for module level functions but like the partial import for classes. The problem with this is when you want to do both.
 
+## How to span argument lists across lines
+
+When an argument list, either in function definition or call, gets too long for a line it must be broken across lines. There are many different ways to achieve this but it would probably be best to agree on just one.
+
+There are so many alternative approaches that instead of trying to list all or even some of them it's probably best just to present the ones we like and then have a discussion about those.
+
+Matthew says:
+  > I like to include the first argument on the first line and line up remaining arguments below it:
+
+    def foo(first,
+            second,
+            third):
+
+  > I find the aligned argument start to be easy to track down whithout adding any more lines than necessary. It does lead to diff churn when adding arguments at the beginning and end but I don't consider that a problem as code is read far more often than it is written or reviewed.
