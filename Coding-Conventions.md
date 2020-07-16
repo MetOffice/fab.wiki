@@ -26,6 +26,12 @@ Conversesly the first approach is very clear on the origin of things and there i
 Matthew says:
   > I tend to use the full import for module level functions but like the partial import for classes. The problem with this is when you want to do both.
 
+Steve says:
+  >  I like the suggestion of using the partial import for class names and the full import for functions; I guess in the case of needing both there's nothing stopping us from having 2 import lines?  Perhaps with the added convention that where we have imports from the same module they must be adjacent to each other:
+
+     import some.module
+     from some.module import AClass
+
 ## How to span argument lists across lines
 
 When an argument list, either in function definition or call, gets too long for a line it must be broken across lines. There are many different ways to achieve this but it would probably be best to agree on just one.
@@ -40,3 +46,15 @@ Matthew says:
             third):
 
   > I find the aligned argument start to be easy to track down whithout adding any more lines than necessary. It does lead to diff churn when adding arguments at the beginning and end but I don't consider that a problem as code is read far more often than it is written or reviewed.
+
+Steve says:
+  > I do like the above approach (of keeping first argument inlined and subsequent arguments lined up with the first) but it gets awkward when you have this situation:
+
+    def quite_long_function_name(and_first_argument_is_also_quite_long, # maybe over 80
+                                 or_first_arg_is_short_but_later_arg_is_long,
+
+  > It's quite possible (probably, even) that the above situation arises from a design failure and the arguments shouldn't ever be statement or appear long enough for this to happen... but when it does I tend to switch to the argument style of having the first argument on the next line (indented to 4 characters):
+
+    def quite_long_function_name(
+        and_first_argument_is_also_quite_long,
+        or_first_arg_is_short_but_later_arg_is_long,
