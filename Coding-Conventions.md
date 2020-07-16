@@ -58,3 +58,30 @@ Steve says:
     def quite_long_function_name(
         and_first_argument_is_also_quite_long,
         or_first_arg_is_short_but_later_arg_is_long,
+
+## General line continuation
+
+Python is happy to continue to the next line with no newline escape provided it is enclosed by a structure of some sort:
+    
+    setting_a_variable = [
+        this_is_fine,
+    ]
+
+But where there isn't an enclosing structure one has to use either an escaped newline or an enclosing tuple, our most common case of doing this would be:
+
+    from fab.some.module import \
+        thingA, \
+        thingB
+
+versus:
+
+    from fab.some.module import (
+        thingA,
+        thingB,
+    )
+
+Steve says:
+  > I think the latter (i.e. not using escapes) is more common
+
+
+
