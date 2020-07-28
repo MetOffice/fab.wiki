@@ -5,40 +5,40 @@ This side bar is hand curated and tries to make up for the lack of other organis
 ### Progress
 
 * Phase 2
-  * [Highlight Report](Phase2HighlightReport)
-  * [Technical Report](EndOfPhase2TechnicalReport)
+  * [Highlight Report](https://github.com/metomi/fab/wiki/Phase-2-Highlight-Report)
+  * [Technical Report](https://github.com/metomi/fab/wiki/End-of-Phase-2-Technical-Report)
 * Phase 3
-  * [Technical Report](Phase3TechnicalReport)
+  * [Technical Report](https://github.com/metomi/fab/wiki/Phase-3-Technical-Report)
 
 ### Development
 
-* [Development Process](DevelopmentProcesses)
-* [Coding Conventions](CodingConventions)
-* [Glossary](Glossary)
-* [Concerning the Database](ConcerningTheDatabase)
-* [Unit Test Coverage](UnitTestCoverage)
-* [Issues With the System Testing Framework](IssuesWithTheSystemTestingFramework)
+* [Development Process](https://github.com/metomi/fab/wiki/Development-Processes)
+* [Coding Conventions](https://github.com/metomi/fab/wiki/Coding-Conventions)
+* [Glossary](https://github.com/metomi/fab/wiki/Glossary)
+* [Concerning the Database](https://github.com/metomi/fab/wiki/Concerning-The-Database)
+* [Unit Test Coverage](https://github.com/metomi/fab/wiki/Unit-Test-Coverage)
+* [Issues With the System Testing Framework](https://github.com/metomi/fab/wiki/Issues-With-the-System-Testing-Framework)
 
 ### Design
 
-* [Ideas for the Future](IdeasForTheFuture)
-* [Future Exascale Fortran Build System](FutureExascaleFortranBuildSystem)
-* [Requirements](Requirements)
-* [Designing the UI](DesignUI)
-* [Graph Implementation Options](GraphImplementationOptions)
-* [Thinking About the Queue](ThinkingAboutTheQueue)
+* [Ideas for the Future](https://github.com/metomi/fab/wiki/IdeasForTheFuture)
+* [Future Exascale Fortran Build System](https://github.com/metomi/fab/wiki/FutureExascaleFortranBuildSystem)
+* [Requirements](https://github.com/metomi/fab/wiki/Requirements)
+* [Designing the UI](https://github.com/metomi/fab/wiki/DesignUI)
+* [Graph Implementation Options](https://github.com/metomi/fab/wiki/GraphImplementationOptions)
+* [Thinking About the Queue](https://github.com/metomi/fab/wiki/Thinking-About-The-Queue)
 
 ### Experimentation
 
-* [Choosing a Hash Function](ChoosingAHashingFunction)
-* [DAG Libraries](DagLibraries)
-* [Database Connection Test](DatabaseConnectionTest)
+* [Choosing a Hash Function](https://github.com/metomi/fab/wiki/Choosing-A-Hashing-Function)
+* [DAG Libraries](https://github.com/metomi/fab/wiki/DagLibraries)
+* [Database Connection Test](https://github.com/metomi/fab/wiki/Database-Connection-Test)
 
 ### Management
 
-* [Project Plan](ProjectPlan)
-* [Risk and Issue Log](RiskAndIssueLog)
-* [Stakeholder Analysis](StakeholderAnalysis)
-* [Project Board Documents](ProjectBoardDocuments)
-* [Tech Meeting Minutes](TechMeetingMinutes)
-  * [Tech Meeting 15th April 2020](TechMeeting15Apr2020)
+* [Project Plan](https://github.com/metomi/fab/wiki/Project-Plan)
+* [Risk and Issue Log](https://github.com/metomi/fab/wiki/Risk-And-Issue-Log)
+* [Stakeholder Analysis](https://github.com/metomi/fab/wiki/Stakeholder-Analysis)
+* [Project Board Documents](https://github.com/metomi/fab/wiki/Project-Board-Documents)
+* [Tech Meeting Minutes](https://github.com/metomi/fab/wiki/Tech-Meeting-Minutes)
+  * [Tech Meeting 15th April 2020](https://github.com/metomi/fab/wiki/Tech-Meeting-15Apr2020)
