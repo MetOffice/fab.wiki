@@ -1,12 +1,14 @@
 ## Navigation
 
-This section is hand curated and tries to make up for the lack of other organisational tools in this wiki platform.
+This side bar is hand curated and tries to make up for the lack of other organisational tools in this wiki platform.
 
 ### Progress
 
 * Phase 2
   * [Highlight Report](Phase2HighlightReport)
   * [Technical Report](EndOfPhase2TechnicalReport)
+* Phase 3
+  * [Technical Report](Phase3TechnicalReport)
 
 ### Development
 
