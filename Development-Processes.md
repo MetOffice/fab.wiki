@@ -12,9 +12,9 @@ There are a number of requirements which must be met before a change (pull reque
 
 ### Code Review
 
-Before a branch may be merged to trunk it requires to pass review by at least one reviewer. This was discussed in #17 and should be enforced by GitHub.
+Before a branch may be merged to trunk it requires to pass review by at least one reviewer from the core team. This was discussed in #17 and should be enforced by GitHub.
 
-### Pass Packaging Tests
+### Pass Automatic Tests
 
 GitHub will automatically run a number of tests on modification of a pull request. This includes running unit tests and potentially other tests. All of these must be successful before a branch may be merged to master.
 
