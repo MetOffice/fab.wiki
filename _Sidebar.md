@@ -1,7 +1,5 @@
 ## Navigation
 
-This side bar is hand curated and tries to make up for the lack of other organisational tools in this wiki platform.
-
 ### Progress
 
 * Phase 2
