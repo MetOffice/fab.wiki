@@ -17,3 +17,7 @@ A function which is often required prior to building but which is not part of th
 The first requirement has been fulfilled although there will likely be some further enhancements and finessing required in the future.
 
 The second requirement was fulfilled by implementing a simple export from a Git repository. This is a little more difficult due to the assumptions of how a repository will be used bound up in Git. In particular this implementation does not yet support branches, it will only export the "master" branch. However it does demonstrate the flexibility sought.
+
+## Project Administration
+
+In addition to the phase goals we have continued to evolve our coding standards and project processes.
