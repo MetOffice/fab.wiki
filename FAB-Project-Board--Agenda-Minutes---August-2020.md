@@ -1,6 +1,6 @@
 ### 7th August 2020 
 
-# Attendance 
+# Attendance (Provisional)
 	– Glenn Greed (Met Office) - Project Exec
 	– Richard Gilham (Met Office) - Project Manager
 	– Steven Wardle (Met Office) - Tech Lead
