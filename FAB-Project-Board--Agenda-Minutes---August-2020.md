@@ -9,7 +9,7 @@
 	– Keir Bovis (Met Office) - NGMS stakeholder
 	– Douglas Boyd (Met Office) - UM Partnerships stakeholder
 
-# Actions from last Project Board 
+# Actions From Last Project Board 
 ACTION 1- RG to rewrite deliverables to be more explicitly in LFRic language (do XYZ, add examples). Carried Over from last PB. 
 
 ACTION 2- ALL to add to stakeholder document along with outline details Document needs full review. Carried Over from last PB.
