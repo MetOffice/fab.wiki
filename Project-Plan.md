@@ -7,7 +7,6 @@ Early phases of the project occurred prior to this github project being set up a
 Phases are documented in reverse order to keep newer information at the top.
 
 Placeholders for future phases:
-* Phase 4- building the feature set (Autumn 2020)
 * Phase 5- towards building UM and LFRic (Spring 2021)
 
 (NB- plan for later phases to refer back to requirements)
@@ -15,9 +14,12 @@ Critical path activities will be noted in bold.
 
 ***
 ## Phase 4 (Sept 2020 - Nov 2020)
+This stage will work on building the Fab feature set, focused on implementation of the requirements.
 
-### Overview & deliverables
-To follow
+### Overview & deliverables (in progress)
+* To follow and match to requirement page
+
+psyclone, fortran/c, JULES, partners, annotate requirements (match to unit/system tests?)
 
 
 ### Resources
