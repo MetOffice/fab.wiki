@@ -15,17 +15,15 @@ Risks:
 
 ## Issues (risks that are presently occurring) 
 
+## Risks (but are not presently occurring)
+
 **Staff absence, loss or redirection**
 * Impacts : Slow down delivery
-* Urgency (if issuse) : Low
+* Urgency (if issuse) :
 * Impact : Medium
-* Likelihood (if risk) : --
-* Mitgation + Target Score : The project presently has a small team, but has recently been extended; documentation and ready access to customers and stakeholders means recovery by bringing in new staff will be as painless as possible. Introduction of new developers may cause short term additional drain on resoruces. COVID-19 is affecting capacity to work. Target- reduce to risk
-* Review date : August-2020
-
-
-
-## Risks (but are not presently occurring)
+* Likelihood (if risk) : Medium
+* Mitgation + Target Score : The project presently has a small team, but has recently been extended; documentation and ready access to customers and stakeholders means recovery by bringing in new staff will be as painless as possible. Introduction of new developers may cause short term additional drain on resoruces. Long term mitigation will be to extend developer pool but not looking viable in the short term. A pause during August mitigates specific issues in the short term. Target- reduce impact to low impact.
+* Review date : Dec-2020
 
 **Fab does not work for key customers**
 * Impacts : Failure of project
