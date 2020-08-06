@@ -14,6 +14,20 @@ Placeholders for future phases:
 Critical path activities will be noted in bold.
 
 ***
+## Phase 4 (Sept 2020 - Nov 2020)
+
+### Overview & deliverables
+To follow
+
+
+### Resources
+* Project management- 0.1 FTE Met Office Scientific Systems Manager
+* Project team - 3 x 0.5 FTE Met Office Scientific Software Engineers
+
+### Reports
+To follow
+
+***
 ## Phase 3 (April 2020 - July 2020)
 
 ### Overview & deliverables
@@ -27,12 +41,12 @@ This stage will work on consolidation of the Fab architecture and prepare the ec
 
 
 ### Resources
-
 * Project management- 0.1 FTE Met Office Scientific Systems Manager
 * Project team - 3 x 0.5 FTE Met Office Scientific Software Engineers
 
 ### Reports
-To follow
+* [Phase 3 technical report](Phase-3-Technical-Report)
+* [Phase 3 highlight report](Phase-3-Highlight-Report)
 
 ***
 ## Phase 2 (Nov 2019 to March 2020)
