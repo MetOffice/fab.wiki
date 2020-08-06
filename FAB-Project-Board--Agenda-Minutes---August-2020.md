@@ -48,7 +48,11 @@ Keir recently carried out a project audit, which generally went well. The action
 
 ### Stakeholder discussion (RG)
 
-[Stakeholder-Analysis](Stakeholder Analysis) page.
+[Stakeholder Analysis](StakeholderAnalysis) page.
+
+### [Plan for Phase 4](Project-Plan#phase-4-sept-2020---nov-2020)
+
+As mentioned earlier, we will pause for the duration of August.
 
 ## AOB
 
