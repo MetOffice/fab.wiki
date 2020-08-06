@@ -26,11 +26,11 @@ ACTION 4- Stakeholder review
 
 ## Main Agenda
 
-### 'Pathway to Green' (RG)
+### Pathway to Green (RG)
 
 At the last NGMS programme board, Fab reported only Issues at Amber. As mentioned in the hightlight report, this has since been reduced to a risk. This will likely result in the amber swapping to risks. Given the widespread shortage of SSE resource, this is a risk we will probably have to put up with long term.
 
-### 'Project Audit' (RG)
+### Project Audit (RG)
 
 Keir recently carried out a project audit, which generally went well. The actions arising were:
 
@@ -46,9 +46,11 @@ Keir recently carried out a project audit, which generally went well. The action
 * 04 this meeting is that project board
 * 05 see below...
 
-### 'Stakeholder discussion' (RG)
+### Stakeholder discussion (RG)
 
-* [Stakeholder-Analysis](Stakeholder Anaiysis)
+[Stakeholder-Analysis](Stakeholder Analysis) page.
 
-### Date Of Next Meeting 
+## AOB
+
+## Date Of Next Meeting 
 TBC 
