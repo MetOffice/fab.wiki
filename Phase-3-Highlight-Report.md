@@ -33,9 +33,13 @@ This was not directly attempted but the work on supporting C code and the extens
 
 ## Risks & Issues
 
+Link to [risk and issue page](Risk-and-Issue-Log)
+
+Main change is to reduce staffin to a risk now that covid-19 impacts have largely passed, and a planned tactical pause during August.
+
 ## Staff welfare
 
-
+Reduced resource and resource redirection around the broader team that delivers to Fab has been challenging to manage. However, various measures have been taken to prevent pushing staff too hard. Pressures external to the project will continue to loom but are being closely watched.
 
 ## Next Phase
 
