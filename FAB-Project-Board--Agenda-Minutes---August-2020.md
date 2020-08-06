@@ -20,7 +20,7 @@ ACTION 4- Stakeholder review
 
 # Highlight Report 
 
-[Link to highlight report]
+* [Phase 3 highlight report](Phase-3-Highlight-Report)
 
 ## Minutes
 
