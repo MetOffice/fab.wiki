@@ -3,6 +3,7 @@
 # Attendance (Provisional)
 	– Glenn Greed (Met Office) - Project Exec
 	– Richard Gilham (Met Office) - Project Manager
+        - Giorgia Line (Met Office) - Secretary
 	– Steven Wardle (Met Office) - Tech Lead
 	– Steve Mullerworth (Met Office) - LFRic stakeholder
 	– Matthew Shin (Met Office) - fcm-make stakeholder
