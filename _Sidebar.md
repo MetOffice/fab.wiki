@@ -6,8 +6,8 @@
   * [Highlight Report](https://github.com/metomi/fab/wiki/Phase-2-Highlight-Report)
   * [Technical Report](https://github.com/metomi/fab/wiki/End-of-Phase-2-Technical-Report)
 * Phase 3
+  * [Highlight Report](https://github.com/metomi/fab/wiki/Phase-3-Highlight-Report)
   * [Technical Report](https://github.com/metomi/fab/wiki/Phase-3-Technical-Report)
-  * [Technical Report](https://github.com/metomi/fab/wiki/Phase-3-Highlight-Report)
 
 ### Development
 
