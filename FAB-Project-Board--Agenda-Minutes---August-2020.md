@@ -1,14 +1,14 @@
 ### 7th August 2020 
 
 # Attendance (Provisional)
-	– Glenn Greed (Met Office) - Project Exec
-	– Richard Gilham (Met Office) - Project Manager
-        – Giorgia Line (Met Office) - Secretary
-	– Steven Wardle (Met Office) - Tech Lead
-	– Steve Mullerworth (Met Office) - LFRic stakeholder
-	– Matthew Shin (Met Office) - fcm-make stakeholder
-	– Keir Bovis (Met Office) - NGMS stakeholder
-	– Douglas Boyd (Met Office) - UM Partnerships stakeholder
+* Glenn Greed (Met Office) - Project Exec
+* Richard Gilham (Met Office) - Project Manager
+* Giorgia Line (Met Office) - Secretary
+* Steven Wardle (Met Office) - Tech Lead
+* Steve Mullerworth (Met Office) - LFRic stakeholder
+* Matthew Shin (Met Office) - fcm-make stakeholder
+* Keir Bovis (Met Office) - NGMS stakeholder
+* Douglas Boyd (Met Office) - UM Partnerships stakeholder
 
 # Actions From Last Project Board 
 ACTION 1- RG to rewrite deliverables to be more explicitly in LFRic language (do XYZ, add examples). Carried Over from last PB. 
