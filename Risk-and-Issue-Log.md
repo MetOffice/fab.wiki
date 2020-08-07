@@ -95,5 +95,5 @@ Item template
 
 ## Known Technical/Workaround Debts
 
-### Usage of shared arrays in the queue (rather than the database)
-Incurred during Phase 3 to achieve C functionality. DETAILS TO FOLLOW (Steve)
+### Usage of shared structures in the queue (rather than the database)
+Incurred during Phase 3 whilst reworking the core part of the application.  Now that the queue works off of Artifacts rather than Tasks the job of understanding relationships and ordering of execution is slightly more difficult to track.  The solution currently implemented is to use a type of shared array/dictionary which is available to all worker processes.  However these aren't particularly clean from a code point of view and may not be performant when we start scaling to bigger projects.  It seems to make sense that the correct thing to do will be to treat the state database as our persistent memory instead, but given the scale and lateness of the task in Phase 3 there wasn't time to implement this.
