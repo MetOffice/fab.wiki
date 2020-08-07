@@ -6,7 +6,7 @@
 * Giorgia Line (Met Office) - Secretary
 * Steven Wardle (Met Office) - Tech Lead
 * Steve Mullerworth (Met Office) - LFRic stakeholder
-* Matthew Shin (Met Office) - fcm-make stakeholder
+* Matthew Shin (Met Office) - fcm-make stakeholder - APOLOGIES
 * Keir Bovis (Met Office) - NGMS stakeholder
 * Douglas Boyd (Met Office) - UM Partnerships stakeholder
 
