@@ -7,20 +7,31 @@ Early phases of the project occurred prior to this github project being set up a
 Phases are documented in reverse order to keep newer information at the top.
 
 Placeholders for future phases:
-* Phase 5- towards building UM and LFRic (Spring 2021)
+* Phase 5- towards building UM and LFRic with MVP (Spring 2021)
+* Phase 6- enhancing UM and LFRic functionality (Summer 2021)
 
 (NB- plan for later phases to refer back to requirements)
 Critical path activities will be noted in bold.
 
 ***
 ## Phase 4 (Sept 2020 - Nov 2020)
+
 This stage will work on building the Fab feature set, focused on implementation of the requirements.
 
-### Overview & deliverables (in progress)
-* To follow and match to requirement page
+### Overview & deliverables (under discussion)
 
-psyclone, fortran/c, JULES, partners, annotate requirements (match to unit/system tests?)
+* **Support for psyclone (Tech Req 13(ii)a)**
+* **Fortran/C interoperability (Func Req 3(vii))**
+* Annotate the requirements page to note completed/outstanding items
+* Demonstrate building JULES (or suitable alternative) as an example of a large real-world code (stretch)
+  * This is expected to flush out shortcomings in what we've done already that can be addressed
 
+We will seek expression of interest from developers in the UM Partnership to contribute developments. In particular, the extract tool looks like a good opportunity.
+
+Further items we are deliberately not doing now include:
+* Merging- not for now as we have MVP to allow us to develop the main build tool. It is hoped that non-MO developers may work in this area as a non-critical path activity.
+* Building libraries- should be largely incidental from the main thrust of the build tool. If we can't build programmes, we can't build libraries.
+* Incremental builds- no point in spending effort on this if we can't build from scratch.
 
 ### Resources
 * Project management- 0.1 FTE Met Office Scientific Systems Manager
