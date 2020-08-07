@@ -11,7 +11,7 @@
 ## Project Team
 
 * Richard Gilham (Met Office) - Project Manager
-* Joe Mancell (Met Office) - Tech Lead
+* Steve Wardle (Met Office) - Tech Lead
 * Matthew Hambley (Met Office) - Project Team member
 * Giorgia Line (Met Office) - Project Team member
 
