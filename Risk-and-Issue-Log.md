@@ -91,3 +91,9 @@ Item template
 * Likelihood (if risk) : 
 * Mitgation + Target Score : 
 * Review date : 
+
+
+## Known Technical/Workaround Debts
+
+### Usage of shared arrays in the queue (rather than the database)
+Incurred during Phase 3 to achieve C functionality. DETAILS TO FOLLOW (Steve)
