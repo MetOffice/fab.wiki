@@ -12,6 +12,7 @@
 ### Development
 
 * [Development Process](https://github.com/metomi/fab/wiki/Development-Processes)
+* [Development Environment](https://github.com/metomi/fab/wiki/Development-Environment)
 * [Coding Conventions](https://github.com/metomi/fab/wiki/Coding-Conventions)
 * [Glossary](https://github.com/metomi/fab/wiki/Glossary)
 * [Concerning the Database](https://github.com/metomi/fab/wiki/Concerning-The-Database)
