@@ -1,6 +1,6 @@
 Project documentation is maintained in this wiki.
 
-Scope
+Project Scope
 ~~~~~~~~~
 
 To design and create a build and extract system for the Met Office’s major scientific applications, specifically LFRic and the UM. Fab will provide a robust, portable and flexible workflow solution for these tasks to replace current tooling which is unable to meet LFRic and the UM’s requirements.
