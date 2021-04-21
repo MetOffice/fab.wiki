@@ -17,6 +17,7 @@ Information relating to the doing of the project.
 - Investigative work assessing usage of `DAG libraries`_.
 - Initial thoughts regarding options_ for implementing the build graph.
 - At some point the tool will need a `user interface`_.
+- We will need to `configure fab`_.
 
 .. _glossary: Glossary
 .. _evaluating: FutureExascaleFortranBuildSystem
@@ -24,6 +25,7 @@ Information relating to the doing of the project.
 .. _DAG libraries: DagLibraries
 .. _options: GraphImplementationOptions
 .. _user interface: DesignUI
+.. _configure fab: Configuration
 
 Management
 ~~~~~~~~~~
