@@ -16,5 +16,10 @@ Zero configuration mode has no explicit configuration and so imposes no requirem
   - Site configuration is held in a known location and effects all instances of Fab running in that site.
   - Project configuration is held in a project's source tree and effects builds of that project.
   - Path configuration is also held in a project's source tree but effects only specific sub-trees.
+- Each task type (compiler, source processor, etc) will require its own unique paramters.
 
-## Possibilities
+## Analysis
+
+The requirements suggest multiple axes on which this problem may be considered.
+
+Options might be grouped per task type. This means that, for instance, all the arguments for the Fortran compiler will be held in one place. However this implies that all the options for a single file will not be together. e.g. Options for the C preprocessor in one group and for the C compiler of the same file, a different group.
