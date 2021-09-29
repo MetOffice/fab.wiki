@@ -16,9 +16,28 @@ A5 –RG to discuss with DB how best to communicate with partners to seek expres
 
 ## Present Project Phase
 
-[Phase 4 highlight report](https://github.com/metomi/fab/wiki/Phase-4-Highlight-Report)
+Phase 4 of the project is still technically live. The main goals [from the phase 4 plan](https://github.com/metomi/fab/wiki/Project-Plan#phase-4-sept-2020---nov-2020) have seen some progress:
+
+* Building JULES largely works with some minor tweaks needed, eg to pick up a missing pattern
+* Fortran-C capability is on Master, the main thing needed for the UM
+
+It is proposed that we close phase 4 to make a clean break for the fresh start promised by the arrival of contractors.
 
 ## Next Project Phase **Main Topic**
+
+In October, 2 contractors will be starting with us- David Brown on 11th October, and Byron Blay on 18th October (date TBC). This is a new departure for us, and is a calculated risk to learn about how to work with external resource. Thanks to Keir Bovis and Phil Gill for helping with recruitment.
+
+It is expected that the first couple of weeks will involve corporate onboarding, and familiarisation with Fab and all the supporting things that implies. Line management will be overseen by Keir Bovis, and Fab task management by Richard Gilham.
+
+The plan is for David and Byron to push Fab forward to demonstrate a Minimum Viable Product for UM and LFRic (excluding, eg, incremental builds). This will require both development of Fab's functionality and applying it to the JULES, UM and LFRic codebases. Note that JULES and UM bring in successive portions of the code compiled by LFRic, and provide many co-benefits in terms of quality and sustainability.
+
+
+
+
+### Roles and ways of working
+
+
+
 
 ## Standing Items
 
@@ -33,6 +52,9 @@ No concerns at present. Keir Bovis will line manage our contractors and ensure t
 ### Review Risk/Issue Log
 
 The [risk and issue log](https://github.com/metomi/fab/wiki/Risk-And-Issue-Log) has had an incremental refresh.
+
+* Staffing the dominating issue, but with a major mitigation in the form of contractor imminent. 
+* Also a minor niggle about GitHub actions changing under us. Possibly an illustrative point for NGMS more generally.
 
 ### Pathway to Green
 
