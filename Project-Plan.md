@@ -6,15 +6,35 @@ Early phases of the project occurred prior to this github project being set up a
 
 Phases are documented in reverse order to keep newer information at the top.
 
-Placeholders for future phases:
-* Phase 5- towards building UM and LFRic with MVP (Spring 2021)
-* Phase 6- enhancing UM and LFRic functionality (Summer 2021)
-
 (NB- plan for later phases to refer back to requirements)
 Critical path activities will be noted in bold.
 
 ***
-## Phase 4 (Sept 2020 - Nov 2020)
+## Phase 7 (dates TBC) Demonstrator Enhancement
+
+This phase will improve Fab through implementation requirements with aim of improving it usability with major codes to a beta-version type level. Detailed timing and planning will depend on the outcomes of previous phases.
+
+A key outcome will be to identify remaining work required before customer projects would be prepared to implement Fab over existing solutions.
+
+***
+## Phase 6 (Apr-2022 - Jun-2022) LFRic Demonstrator
+
+In practice, work towards Phase 6 may run in parallel to Phase 5, starting early. This will be a tactical decision based on how specific tasks map onto the available people. However, if we can't built the UM it's likely we can't build LFRic either.
+
+* **Support for psyclone (Tech Req 13(ii)a)** (carried over the from Stage 4).
+* Minimally functional demonstration build of LFRic
+
+***
+## Phase 5 (Sept 2021 - Mar-2022) UM Demonstrator
+
+It is expected that most of the required functionality for building JULES and UM, which represent successively larger parts of the LFRic codebase, is already present. This stage will therefore identify and remedy any gaps and demonstrate application of Fab to large codebases.
+
+* Onboarding and familiarisation of new staff
+* Demonstration build of JULES
+* **Demonstration build of UM**
+
+***
+## Phase 4 (Sept 2020 - Sept 2021)
 
 This stage will work on building the Fab feature set, focused on implementation of the requirements.
 
