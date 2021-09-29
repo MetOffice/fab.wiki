@@ -20,16 +20,16 @@ Risks:
 * Urgency (if issuse) : Medium
 * Impact : Medium
 * Likelihood (if risk) : Occurring
-* Mitgation + Target Score : Project timeline is being allowed to slip. Addition of more developers will go to other projects before Fab. Escalate to project exec. Target- reduce to risk
-* Review date : Jun-21
+* Mitgation + Target Score : Contractors due to start in Oct-21. Should be allowed to settle in before reassessment, noting that the nature of this risk/issue will change once we actually have staff that can get sick. Target- reduce to risk
+* Review date : Dec-21
 
 **External software dependencies**
 * Impacts : Frequent breakages; stuck at old version; security
 * Urgency (if issuse) : Low
 * Impact : Medium
 * Likelihood (if risk) : Occurring
-* Mitgation + Target Score : Fab is taking a cautious approach to using external libraries; writing in Python3 will ensure good availability of dependencies when they are used. Currently technically an issue due to a problem with GCC version changing on GitHub actions. Tactical and long-term mitigations are proceeding well. Target- reduce to risk
-* Review date : Jun-21
+* Mitgation + Target Score : Fab is taking a cautious approach to using external libraries; writing in Python3 will ensure good availability of dependencies when they are used. **Currently technically an issue due to a problem with GCC version changing on GitHub actions.** Tactical and long-term mitigations are proceeding well. Target- At plausible target
+* Review date : Dec-21
 
 ## Risks (but are not presently occurring)
 
@@ -39,7 +39,7 @@ Risks:
 * Impact : High
 * Likelihood (if risk) : Low
 * Mitgation + Target Score : Pre-project work consulted extensively with customers and stakeholders; project team have good understanding of existing solutions; main customers can continue to use existing solutions. At target.
-* Review date : Jun-21
+* Review date : Dec-21
 
 **Missed requirements**
 * Impacts : Time or quality of products
@@ -47,7 +47,7 @@ Risks:
 * Impact : Medium
 * Likelihood (if risk) : Low
 * Mitgation + Target Score : Pre-project work consulted widely with internal customers with good knowledge of existing and anticipated requirements of MO and collaborators' needs; collaborators are not mandated to use Fab; involvement of external parties will be phased in as project progresses. Target- at target
-* Review date : Jun-21
+* Review date : Dec-21
 
 **Collaborator delivery of promised developments**
 * Impacts : Affect on time or quality
@@ -55,7 +55,7 @@ Risks:
 * Impact : Medium
 * Likelihood (if risk) : Low
 * Mitgation + Target Score : Historically, collaborators have not been great at delivering promised work; mitigation is to gradually phase in collaborator involvement as the project progresses. Target- at target
-* Review date : Jun-21
+* Review date : Dec-21
 
 **Ill defined requirements**
 * Impacts : Affect time or quality
@@ -63,7 +63,7 @@ Risks:
 * Impact : Medium
 * Likelihood (if risk) : Low
 * Mitgation + Target Score : Requirements gathered pre-project were collected using a good selection of customers and stakeholders; keep requirements fixed during initial implementation of software to manage external influences; phased engagement with broader audience as project progresses. Target- at target
- * Review date : Jun-21
+ * Review date : Dec-21
 
 **Software quality**
 * Impacts : Reliability issued for customers
@@ -71,7 +71,7 @@ Risks:
 * Impact : Low
 * Likelihood (if risk) : Low
 * Mitgation + Target Score : Using standard quality approaches (eg version control, documentation, testing); development during early stages limited to experienced MO developers using buddy reviewing; appropriate working practices will be formalised as project progresses to support engagement with wider developer community. Target- at target
-* Review date : Jun-21
+* Review date : Dec-21
 
 **Long term sustainability**
 * Impacts : Higher ongoing maintenance costs
@@ -79,7 +79,7 @@ Risks:
 * Impact : Medium
 * Likelihood (if risk) : Low
 * Mitgation + Target Score : Choice of python3 (as opposed to python2); python skills are widely available; design principles try to minimise decisions that introduce future limitations. Target- at target
-* Review date : Jun-21
+* Review date : Dec-21
 
 ### Item template (ignore)
 
