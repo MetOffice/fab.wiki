@@ -1,5 +1,4 @@
-
-## Project Scope
+# Project Scope
 
 Fab will 
 * Develop software to build codebases including major Met Office scientific applications. This will include LFRic, UM and JULES but will be in principle transferable to many science codebases.
@@ -8,7 +7,7 @@ Fab will
 Fab will not
 * Implement the fab software as the default extract/build tool for any software
 
-## Project Plan- Overview
+# Project Plan- Overview
 
 Fab will be run in a series of phases. These are the same as project stages but the term 'phase' is used to better align with how github is set up.
 
