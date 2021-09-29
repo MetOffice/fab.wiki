@@ -31,13 +31,24 @@ It is expected that the first couple of weeks will involve corporate onboarding,
 
 The plan is for David and Byron to push Fab forward to demonstrate a Minimum Viable Product for UM and LFRic (excluding, eg, incremental builds). This will require both development of Fab's functionality and applying it to the JULES, UM and LFRic codebases. Note that JULES and UM bring in successive portions of the code compiled by LFRic, and provide many co-benefits in terms of quality and sustainability.
 
+It is proposed that the following milestones are set up with the NGMS Programme, largely representing a retiming of existing ones:
 
+* Mar-22 Fab UM build demonstrator
+* Jun-22 Fab LFRic build demonstrator
 
+Later phases would look at enhancing Fab such that it may take over from existing solutions. the work required would be based on an assessment of the demonstrators. Implementation by LFRic and/or UM would require discussion with the relevant projects.
 
 ### Roles and ways of working
 
+David and Byron are experienced developers and will likely have views about how they would like to work. We must respect this and allow them to self-organise for efficiency. Both lean towards Agile in their approach.
 
+At the outset, the existing Fab project team will need to take time to get them up to speed both in terms of what has been done and what development work is anticipated to meet/exceed the two milestones. Throughout, it is expected that the project team will act in this consultant role.
 
+Initially, we will take a cautious approach to protecting Master. One of the existing project team will review Pull Requests. As we build confidence in each other, we will consider relaxing this. However, we expect good communication to be maintained to ensure Met Office team members retain good knowledge of Fab.
+
+In terms of communication, we will leverage existing comms routes. We will also discuss the possibility of daily/weekly standups, depending on what works for all.
+
+The Project Board should be updated approximately monthly on progress so that any adjustments can be made.
 
 ## Standing Items
 
