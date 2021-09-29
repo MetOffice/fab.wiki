@@ -1,3 +1,7 @@
 The composition of the project board is recorded in the stakeholder analysis.
 
 ## Project Board Minutes
+
+[PB meeting- August 2020](https://github.com/metomi/fab/wiki/FAB-Project-Board--Agenda-Minutes---August-2020)
+
+[PB meeting- October 2021](https://github.com/metomi/fab/wiki/FAB-Project-Board--Agenda-Minutes---October-2021)
