@@ -32,13 +32,23 @@ No concerns at present. Keir Bovis will line manage our contractors and ensure t
 
 ### Review Risk/Issue Log
 
+The [risk and issue log](https://github.com/metomi/fab/wiki/Risk-And-Issue-Log) has had an incremental refresh.
+
 ### Pathway to Green
+
+Appointment of contractors offers a good opportunity to ensure Fab is healthy.
 
 ### Review Stakeholders
 
+At present, the [stakeholder analysis](https://github.com/metomi/fab/wiki/Stakeholder-Analysis) is probably fit for purpose because it keeps us focused on our main goal. Once fab is on the way to being proven, then reaching out further would be desirable.
+
 ### Change Management Issues
 
+Once the plan has been agreed, we should determine if it needs to pass through the formal NGMS change management process. A further iteration may be needed later if our estimate of progress through using the contractors is too optimistic.
+
 ## AOB
+
+Project Board membership- Doug and Matt replacements?
  
 ## Next Meeting
  
