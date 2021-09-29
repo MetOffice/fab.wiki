@@ -44,7 +44,7 @@ David and Byron are experienced developers and will likely have views about how 
 
 At the outset, the existing Fab project team will need to take time to get them up to speed both in terms of what has been done and what development work is anticipated to meet/exceed the two milestones. Throughout, it is expected that the project team will act in this consultant role.
 
-Initially, we will take a cautious approach to protecting Master. One of the existing project team will review Pull Requests. As we build confidence in each other, we will consider relaxing this. However, we expect good communication to be maintained to ensure Met Office team members retain good knowledge of Fab.
+Initially, we will take a cautious approach to protecting Master. One of the existing project team will review Pull Requests and Met Office staff have oversight of the quality processes. As we build confidence in each other, we will consider relaxing this. However, we expect good communication to be maintained to ensure Met Office team members retain good knowledge of Fab.
 
 In terms of communication, we will leverage existing comms routes. We will also discuss the possibility of daily/weekly standups, depending on what works for all.
 
