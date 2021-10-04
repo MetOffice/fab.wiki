@@ -2,10 +2,12 @@
 
 Fab will 
 * Develop software to build codebases including major Met Office scientific applications. This will include LFRic, UM and JULES but will be in principle transferable to many science codebases.
+* Demonstrate the use of Fab for specific target applications- LFRic, UM and JULES.
 * Take a quality-focused, open and sustainable approach to minimise barriers for users worldwide.
 
 Fab will not
-* Implement the fab software as the default extract/build tool for any software
+* Implement the Fab software as the default extract/build tool for any software
+* NG-DA and JEDI are explicit out of scope
 
 # Project Plan- Overview
 
