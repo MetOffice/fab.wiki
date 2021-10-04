@@ -44,6 +44,7 @@ In practice, work towards Phase 6 may run in parallel to Phase 5, starting early
 It is expected that most of the required functionality for building JULES and UM, which represent successively larger parts of the LFRic codebase, is already present. This stage will therefore identify and remedy any gaps and demonstrate application of Fab to large codebases.
 
 * Onboarding and familiarisation of new staff
+* Report back tactical work plan to the Project Board for delivery of Phase 5/6 (end Nov-21)
 * Demonstration build of JULES
 * **Demonstration build of UM**
 
