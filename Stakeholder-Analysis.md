@@ -6,7 +6,6 @@
 * Steve Mullerworth (Met Office) - LFRic stakeholder
 * Matt Shin (Met Office) - fcm-make stakeholder
 * Keir Bovis (Met Office) - NGMS stakeholder 
-* Douglas Boyd (Met Office) - UM Partnerships stakeholder
 
 ## Project Team
 
