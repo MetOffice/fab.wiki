@@ -15,11 +15,13 @@ Fab will be run in a series of phases. These are the same as project stages but 
 
 Early phases of the project occurred prior to this github project being set up and are documented internally to the Met Office. From May 2020 onwards, these documents will be maintained on this wiki.
 
+Untimed milestones
+* Advertise Fab to Met Office Partners to raise awareness and encourage use.
+
 Phases are documented in reverse order to keep newer information at the top.
 
 (NB- plan for later phases to refer back to requirements)
 Critical path activities will be noted in bold.
-
 
 ***
 ## Phase 7 (dates TBC) Demonstrator Enhancement
