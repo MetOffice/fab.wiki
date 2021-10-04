@@ -4,15 +4,26 @@
 
 ## Actions From Last Project Board
  
-A1 – Fab team to engage with Stuart and Victoria in their GITHUB analysis.
+A1 – Fab team to engage with Stuart and Victoria in their GITHUB analysis. **CLOSE**
 
-A2 – SW to report back on progress with using a VirtualBox with ubuntu to perform more interactive testing. 
+A2 – SW to report back on progress with using a VirtualBox with ubuntu to perform more interactive testing. **CLOSE**
 
-A3 – RG to add a high-level statement of the project’s scope and circulate it for review to GG and DB.
+* **ACTION** RG to capture requirement to replicate GitHub Actions environment for interactive usage in the future.
 
-A4 – SW to forward the latest UML diagram to Richard Hattersley for review, and check whether class diagrams meet the requirements.
+A3 – RG to add a high-level statement of the project’s scope and circulate it for review to GG and DB. **CLOSE**
 
-A5 –RG to discuss with DB how best to communicate with partners to seek expressions of interest for collaboration.
+* **ACTION** RG to adjust the scope to mention i) demonstration of Fab using JULES, UM, LFRic; ii) state NG-DA and JEDI are out of scope
+* **ACTION** SM to review existing requirements and communicate and new anticipated ones
+
+A4 – SW to forward the latest UML diagram to Richard Hattersley for review, and check whether class diagrams meet the requirements. **CLOSE**
+
+* This was done and no major concerns were voiced. However these are probably now out of date.
+* Agreed that these should be updated later on, rather than an immediate focus.
+
+A5 –RG to discuss with DB how best to communicate with partners to seek expressions of interest for collaboration. **CLOSE**
+
+* Discussion agreed that now is not the time to push Fab with partners. However, later on the NGMS Champions group would be a good route.
+* **ACTION** RG Add milestone to advertise Fab, eg via a Seminar, once the general capability has been proven.
 
 ## Present Project Phase
 
@@ -50,6 +61,12 @@ In terms of communication, we will leverage existing comms routes. We will also 
 
 The Project Board should be updated approximately monthly on progress so that any adjustments can be made.
 
+Notes from discussion:
+* Contractors presently have funding to the end of FY 21/22. However, further funding may be available if needed.
+* The platforms used for the planned milestones are not specified but will be one of the current Met Office systems, likely SPICE.
+
+* **ACTION** RG Add a milestone at end Nov-21 for contractors to report back their tactical work plan to the project board
+
 ## Standing Items
 
 ### Staff and Resourcing
@@ -82,6 +99,8 @@ Once the plan has been agreed, we should determine if it needs to pass through t
 ## AOB
 
 Project Board membership- Doug and Matt replacements?
+* Matt Shin has kindly offered to remain on the Project Board.
+* The Partnerships rep will be dropped for now, in alignment with above discussion
  
 ## Next Meeting
  
@@ -89,3 +108,12 @@ Date TBC, aiming for early December.
 
 ### Actions for next Project Board
 
+* A6 RG to capture requirement to replicate GitHub Actions environment for interactive usage in the future.
+  * RG- will likely leave this as an open action for now
+* A7 RG to adjust the scope to mention i) demonstration of Fab using JULES, UM, LFRic; ii) state NG-DA and JEDI are out of scope
+  * RG- DONE
+* A8 SM to review existing requirements and communicate and new anticipated ones
+* A9 RG Add milestone to advertise Fab, eg via a Seminar, once the general capability has been proven.
+  * RG- DONE at top of project plan page
+* A10 RG Add a milestone at end Nov-21 for contractors to report back their tactical work plan to the project board
+  * RG- DONE added to Phase 5
