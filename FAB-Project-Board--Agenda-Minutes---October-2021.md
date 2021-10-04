@@ -2,6 +2,12 @@
 
 ## Attendees: 
 
+* Glenn Greed
+* Richard Gilham
+* Steve Mullerworth
+* Keir Bovis
+* Matt Shin
+
 ## Actions From Last Project Board
  
 A1 – Fab team to engage with Stuart and Victoria in their GITHUB analysis. **CLOSE**
