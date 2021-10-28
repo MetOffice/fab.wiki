@@ -8,12 +8,18 @@ To create a new conda environment named `fab` with the required packages the fol
 
 (and then activate the new environment with `conda activate fab`)
 
-The system testing module `systest` is not available from `conda` so we install it with `pip` from within the environment:
-
-`pip install systest`
-
-And finally you will need to "install" your working copy of Fab using the `setup.py`:
+And then you will need to "install" your working copy of Fab using the `setup.py`:
 
 `python setup.py install`
 
 (you can also use `develop` rather than `install` which will point the environment directly at your working copy)
+
+# Running tests and checks locally
+
+To replicate what the Github Actions will run on push/PR you can do the following:
+
+`flake8 source system-tests unit-tests setup.py`
+
+`mypy source system-tests unit-tests setup.py`
+
+`pytest`
