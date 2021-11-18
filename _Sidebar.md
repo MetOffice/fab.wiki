@@ -18,6 +18,7 @@
 * [Concerning the Database](https://github.com/metomi/fab/wiki/Concerning-The-Database)
 * [Unit Test Coverage](https://github.com/metomi/fab/wiki/Unit-Test-Coverage)
 * [Issues With the System Testing Framework](https://github.com/metomi/fab/wiki/Issues-With-the-System-Testing-Framework)
+* [Releasing to PyPI](https://github.com/metomi/fab/wiki/Releasing-to-PyPI)
 
 ### Design
 
