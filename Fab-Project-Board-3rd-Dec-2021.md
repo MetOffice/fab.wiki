@@ -16,13 +16,23 @@
 
 ## Present Project Phase
 
-
+* The new project team has come together very well and quickly agreed ways of working etc
+* Familiarisation used JULES as a small but realistic example, and has proven very effective
+  * Dependency analysis has been switched to using fparser2
+  * JULES has been built using Fab. Total time to complete is a similar order
+  * The best way of queueing all the tasks is the subject of lively but constructive discussion
+* Tactical work plan circulated seperately
+  * Key point is that UM and then LFRic will be tackled in series
 
 ## Standing Items
 
 ### Staff and Resourcing
 
+We are well resourced and everyone is working together well.
+
 ### Welfare
+
+No concerns
 
 ### Review Risk/Issue Log
 
@@ -30,15 +40,23 @@ The [risk and issue log](https://github.com/metomi/fab/wiki/Risk-And-Issue-Log).
 
 ### Pathway to Green
 
+If not formally Green, Fab is heading that way.
+
 ### Review Stakeholders
 
 The [stakeholder analysis](https://github.com/metomi/fab/wiki/Stakeholder-Analysis) is...
 
 ### Change Management Issues
 
+None at this time- see AOB
+
 ## AOB
 
+* The move of NEMO to git has resulted in some of the marine groups reaching out to learn about Fab. They are going to have a go with the Fab extract tool 'grab' as alpha testers. This may result in more substantial engagement in the future, triggering a Change Request.
+
 ## Next Meeting
+
+Early/mid Feb?
  
 ### Actions for next Project Board
 
