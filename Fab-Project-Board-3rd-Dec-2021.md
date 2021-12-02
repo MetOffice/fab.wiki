@@ -47,7 +47,7 @@ If not formally Green, Fab is heading that way.
 
 ### Review Stakeholders
 
-The [stakeholder analysis](https://github.com/metomi/fab/wiki/Stakeholder-Analysis) is...
+The [stakeholder analysis](https://github.com/metomi/fab/wiki/Stakeholder-Analysis) has been incrementally refreshed. There are now gaps for Partnerships and the MISS team, although neither seem critical at this time. A pleaceholder for NEMO use caes (see AOB) added.
 
 ### Change Management Issues
 
