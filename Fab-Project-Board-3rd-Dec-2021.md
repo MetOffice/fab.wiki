@@ -36,7 +36,10 @@ No concerns
 
 ### Review Risk/Issue Log
 
-The [risk and issue log](https://github.com/metomi/fab/wiki/Risk-And-Issue-Log)...
+The [risk and issue log](https://github.com/metomi/fab/wiki/Risk-And-Issue-Log) has had an incremental update.
+* Resourcing has been dropped to a risk
+* One Issue technically demanding amber around external dependencies
+* Otherwise everything is disconcertingly good
 
 ### Pathway to Green
 
