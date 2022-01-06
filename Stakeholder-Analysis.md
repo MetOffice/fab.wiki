@@ -2,6 +2,7 @@
 
 * Glenn Green (Met Office) - Project Exec
 * Richard Gilham (Met Office) - Project Manager
+* Giorgia Line (Met Office) - Secretary
 * Steve Wardle (Met Office) - Tech Lead
 * Steve Mullerworth (Met Office) - LFRic stakeholder
 * Matt Shin (Met Office) - fcm-make stakeholder
