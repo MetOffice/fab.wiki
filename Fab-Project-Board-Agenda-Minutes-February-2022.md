@@ -8,6 +8,7 @@
 * Giorgia Line (Met Office) - Secretary
 
 # Actions From Last Project Board
+
 ACTION 1
 * RG Circulate contractor work plan ASAP.
 ACTION 2
@@ -18,15 +19,23 @@ ACTION 3
 #Present Project Phase
 
 #Standing Items
+
 ##Staff and Resourcing
+
 ##Welfare
+
 ##Review Risk/Issue Log
+
 ##Risk and issue log
+
 ##Pathway to Green
+
 ##Review Stakeholders
+
 ##Change Management Issues
 
 #AOB
 
 #Next Meeting
+
 ##Actions for next Project Board
