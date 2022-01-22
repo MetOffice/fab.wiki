@@ -11,31 +11,33 @@
 
 ACTION 1
 * RG Circulate contractor work plan ASAP.
+
 ACTION 2
 * A6 RG to capture requirement to replicate GitHub Actions environment for interactive usage in the future.
+
 ACTION 3
 * A11 RG to circulate contractor work plan ASAP.
 
-#Present Project Phase
+# Present Project Phase
 
-#Standing Items
+# Standing Items
 
-##Staff and Resourcing
+## Staff and Resourcing
 
-##Welfare
+## Welfare
 
-##Review Risk/Issue Log
+## Review Risk/Issue Log
 
-##Risk and issue log
+## Risk and issue log
 
-##Pathway to Green
+## Pathway to Green
 
-##Review Stakeholders
+## Review Stakeholders
 
-##Change Management Issues
+## Change Management Issues
 
-#AOB
+# AOB
 
-#Next Meeting
+# Next Meeting
 
-##Actions for next Project Board
+## Actions for next Project Board
