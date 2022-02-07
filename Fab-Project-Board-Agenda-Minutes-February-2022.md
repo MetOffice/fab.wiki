@@ -10,12 +10,9 @@
 # Actions From Last Project Board
 
 ACTION 1
-* RG Circulate contractor work plan ASAP.
-
-ACTION 2
 * A6 RG to capture requirement to replicate GitHub Actions environment for interactive usage in the future.
 
-ACTION 3
+ACTION 2
 * A11 RG to circulate contractor work plan ASAP.
 
 # Present Project Phase
