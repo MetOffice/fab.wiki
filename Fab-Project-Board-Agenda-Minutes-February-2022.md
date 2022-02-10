@@ -47,7 +47,11 @@ To follow
 
 ## Review Stakeholders
 
+Suggest leaving for now and letting informal organic interactions mature a little.
+
 ## Change Management Issues
+
+None
 
 # AOB
 
