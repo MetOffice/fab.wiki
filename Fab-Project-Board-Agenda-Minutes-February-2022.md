@@ -31,7 +31,9 @@ Pending the review of the Pull Request, the team are taking stock and also build
 
 ## Staff and Resourcing
 
-To follow
+Steve Wardle will be leaving the team in May.
+
+There is no guarantee contractor funding will continue after March, but we are in strong position to argue for continued funding. If contractor funding is lost, the project will need to be paused due to lack of staff resource. 
 
 ## Welfare
 
@@ -39,11 +41,11 @@ No significant convers.
 
 ## Review Risk/Issue Log
 
-To follow
+Lack of staff resource is a risk.
 
 ## Pathway to Green
 
-To follow
+The project is nominally green
 
 ## Review Stakeholders
 
@@ -55,6 +57,13 @@ None
 
 # AOB
 
+Suggested that documentation on config files be put together to allow projects to port their configurations.
+
 # Next Meeting
 
+The next meeting will take place on 7th April 2022
+
 ## Actions for next Project Board
+
+ACTION 1
+* A6 RG to capture requirement to replicate GitHub Actions environment for interactive usage in the future.
