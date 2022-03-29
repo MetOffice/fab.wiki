@@ -69,3 +69,15 @@ PSYclone
 
 The heart of the LFRic project. PSyclone uses a set of instructions to mutates science code for performance. This involves adding OpenMP or OpenACC directives to give thread parallelism or GPU offload. It also involves interposing MPI to provide process parallelism. Plus many other potential optimisations, for instance cache-blocking of loops.
 
+PSyclone is invoked for each algorithm source with a transformation script and produces a rewritten algorithm source, a PSy (Parallel System layer) source and potentially (unimplemented) rewritten kernel sources. This process depends on the source of the kernels invoked by the algorithm, on the transformation script and on the command-line arguments used at invocation. A change to any of these requires PSyclone to be rerun.
+
+The reason that command-line arguments must be taken into account is that although the source may be transformed with a script the gross switch which turns off MPI usage is a command-line argument. Turning off MPI (or re-instating it) requires every file in the PSy layer to be rebuilt.
+
+Make doesn't support command-line dependencies so they have been noted in comments::
+
+    algorithm_psy.f90: algorithm.x90 optimisation.py # command line arguments
+        psyclone -api dynamo0.3 -l all -d $(KERNEL_DIR) -s transformation.py $(CLI_ARGS) -opsy $@ -oalg algorithm_mutant.f90 $<
+
+Be aware that algorithms may not generate a PSy layer, if they contain no kernel invocations.
+
+There is a requirement to support a global transformation script which may be overridden by per-algorithm-file scripts.
