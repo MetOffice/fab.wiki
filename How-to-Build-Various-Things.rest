@@ -1,0 +1,39 @@
+While the LFRic build system is a useful start for understanding how to build Fortran programs and in particular all the special source generation used it is a working system with all the complication and imperfections involved. This page is an attempt to provide more concise directions. Hopefully it can be used
+in conjunction with the LFRic build system to aid understanding.
+
+Fortran
+=======
+
+Recent bug fixes to the LFRic build system have sharpened our understanding of how to build Fortran source and how dependencies between them work.
+
+The first thing to note that it is common practice among Fortran compilers to use file extension to indicate whether a source file needs preprocessing. Uppercase `.F90` indicates it does, lowercase `.f90` indicates it doesn't.
+
+The only dependency implies a transformation is the compilation of source file to object file. This is a one-to-one transformation where one source file generates one object file.
+
+A source file may contain one or more modules and the compiler will generate a module file for each of these. Such module files are named after the module they represent, not the source file from which they come. Naturally these module files may be thought of as depending on the object file the are generated along side.
+
+Where a Fortran source takes advantage of the ``use`` instruction to reference a module it is not uncommon to represent this as a dependency of one object file on another. Although this will work it is not strictly correct and leads to unnecessary re-building.
+
+The purpose of the module file is to hold the API for the module it represents. It only changes if the API changes, as opposed to the object file which changes every time the implementation changes. Thus the correct dependency is of the object on used module files. That way they object is only rebuilt if the APIs it is calling change.
+
+This is summarised by the following Makefile fragment::
+
+    # Although the compiler handles the preprocessing (or not) so the recipes are identical Make needs two
+    # separate rules.
+    #
+    pp_fortran.o: pp_fortran.F90
+        $(FC) $(FFLAGS) -o $@ $<
+
+    fortran.o: fortran.f90
+        $(FC) $(FFLAGS) -o $@ $<
+
+    # Captures the dependency between object files and modules, i.e. which modules the source file references
+    # with a "use" statement.
+    #
+    pp_fortran.o: module_two.mod
+
+    # Instructs make on which modules come with which object files. i.e. If you need a module file these
+    # rules tell you which object file you need to compile.
+    #
+    module_one.mod: fortran.o
+    module_two.mod: fortran.o
