@@ -64,7 +64,7 @@ A Makefile fragment to illustrate this::
     config-meta.json config_namelists.txt: config-meta.conf
         rose_picker $< -directory $(OUTPUT_DIR) -include_dirs $(COMMON_META_DIR)
 
-PSYclone
+PSyclone
 ========
 
 The heart of the LFRic project. PSyclone uses a set of instructions to mutates science code for performance. This involves adding OpenMP or OpenACC directives to give thread parallelism or GPU offload. It also involves interposing MPI to provide process parallelism. Plus many other potential optimisations, for instance cache-blocking of loops.
@@ -81,3 +81,26 @@ Make doesn't support command-line dependencies so they have been noted in commen
 Be aware that algorithms may not generate a PSy layer, if they contain no kernel invocations.
 
 There is a requirement to support a global transformation script which may be overridden by per-algorithm-file scripts.
+
+pFUnit
+======
+
+Our unit testing framework, (pFUnit)[https://github.com/Goddard-Fortran-Ecosystem/pFUnit] Is mostly a preprocessor stage. It takes a `.pf` source file and produces a `.F90` source file.
+
+In order to create the test driver a specially formatted include file must be generated which may be included
+by the driver source.
+
+Pseudo Makefile::
+
+    unit_tests: driver.o $(TEST_OBJECTS)
+      $(FC) $(LDFLAGS) -o $@ $^
+
+    driver.o: $(PFUNIT)/include/driver.F90 testSuites.inc
+      $(FC) $(FFLAGS) -c -o $@ $<
+
+    testSuites.inc: $(LIST_OF_TESTS)
+        echo ! Tests to run >$@
+        for test in $(LIST_OF_TESTS); do echo ADD_TEST_SUITE($(test)_suite) >>$@
+
+    test.F90: test.pf
+        pFUnitParser.py $< $@
