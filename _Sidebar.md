@@ -28,7 +28,7 @@
 * [Designing the UI](https://github.com/metomi/fab/wiki/DesignUI)
 * [Graph Implementation Options](https://github.com/metomi/fab/wiki/GraphImplementationOptions)
 * [Thinking About the Queue](https://github.com/metomi/fab/wiki/Thinking-About-The-Queue)
-* [How to Build Various Things](https://github://github.com/metomi/fab/wiki/How-to-Build-Various-Things)
+* [How to Build Various Things](https://github.com/metomi/fab/wiki/How-to-Build-Various-Things)
 
 ### Experimentation
 
