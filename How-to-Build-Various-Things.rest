@@ -1,6 +1,9 @@
 While the LFRic build system is a useful start for understanding how to build Fortran programs and in particular all the special source generation used it is a working system with all the complication and imperfections involved. This page is an attempt to provide more concise directions. Hopefully it can be used
 in conjunction with the LFRic build system to aid understanding.
 
+Examples are given in a pseudocode based on Makefile syntax. These will not work as makefiles but they should
+provide a concise summary.
+
 Fortran
 =======
 
@@ -37,3 +40,24 @@ This is summarised by the following Makefile fragment::
     #
     module_one.mod: fortran.o
     module_two.mod: fortran.o
+
+LFRic Configurator
+==================
+
+Model configuration is held in Fortran "namelist" files. These are generated using the [Rose](https://github.com/metomi/rose) tool and read by the model. Rather than maintaining two copies of this metadata and requiring them to be kept in sync we chose to extend the Rose metadata format and generate the namelist loading source from it. This is the job of the "Configurator".
+
+It takes a metadata file in and spits out a Fortran source for each namelist described therein. Also produced is a source file which orchestrates the loading of all the configuration and one which allows configuration to be faked for testing purposes. This is all done via a pair of intermediate file which is clumsy but necessary for licencing reasons.
+
+A Makefile fragment to illustrate this::
+
+    configuration_mod.f90: thing_on_config_mod.f90 thing_two_config_mod.f90 ...
+        GenerateLoader $@ %^
+
+    feign_config_mod.f90: rose-meta.json
+        GenerateFeigns rose-meta.json -output $@
+
+    thing_one_config_mod.f90 thing_two_config_mod.f90 ...: config-meta.json
+        GenerateNamelist config-meta.json -directory $(OUTPUT_DIR)
+
+    config-meta.json config_namelists.txt: config-meta.conf
+        rose_picker $< -directory $(OUTPUT_DIR) -include_dirs $(COMMON_META_DIR)
