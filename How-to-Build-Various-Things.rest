@@ -46,7 +46,7 @@ This is summarised by the following Makefile fragment::
 LFRic Configurator
 ==================
 
-Model configuration is held in Fortran "namelist" files. These are generated using the [Rose](https://github.com/metomi/rose) tool and read by the model. Rather than maintaining two copies of this metadata and requiring them to be kept in sync we chose to extend the Rose metadata format and generate the namelist loading source from it. This is the job of the "Configurator".
+Model configuration is held in Fortran "namelist" files. These are generated using the `Rose <https://github.com/metomi/rose>`_ tool and read by the model. Rather than maintaining two copies of this metadata and requiring them to be kept in sync we chose to extend the Rose metadata format and generate the namelist loading source from it. This is the job of the "Configurator".
 
 It takes a metadata file in and spits out a Fortran source for each namelist described therein. Also produced is a source file which orchestrates the loading of all the configuration and one which allows configuration to be faked for testing purposes. This is all done via a pair of intermediate file which is clumsy but necessary for licencing reasons.
 
@@ -75,7 +75,7 @@ A Makefile fragment to illustrate this::
 PSyclone
 ========
 
-The heart of the LFRic project. PSyclone uses a set of instructions to mutates science code for performance. This involves adding OpenMP or OpenACC directives to give thread parallelism or GPU offload. It also involves interposing MPI to provide process parallelism. Plus many other potential optimisations, for instance cache-blocking of loops.
+The heart of the LFRic project. `PSyclone <https://github.com/stfc/psyclone>`_ uses a set of instructions to mutates science code for performance. This involves adding OpenMP or OpenACC directives to give thread parallelism or GPU offload. It also involves interposing MPI to provide process parallelism. Plus many other potential optimisations, for instance cache-blocking of loops.
 
 PSyclone is invoked for each algorithm source with a transformation script and produces a rewritten algorithm source, a PSy (Parallel System layer) source and potentially (unimplemented) rewritten kernel sources. This process depends on the source of the kernels invoked by the algorithm, on the transformation script and on the command-line arguments used at invocation. A change to any of these requires PSyclone to be rerun.
 
@@ -95,7 +95,7 @@ It is also necessary for this automatic source generation process to be bypassed
 pFUnit
 ======
 
-Our unit testing framework, (pFUnit)[https://github.com/Goddard-Fortran-Ecosystem/pFUnit] Is mostly a preprocessor stage. It takes a ``.pf`` source file and produces a ``.F90`` source file.
+Our unit testing framework, `pFUnit <https://github.com/Goddard-Fortran-Ecosystem/pFUnit>`_ Is mostly a preprocessor stage. It takes a ``.pf`` source file and produces a ``.F90`` source file.
 
 In order to create the test driver a specially formatted include file must be generated which may be included
 by the driver source.
