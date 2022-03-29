@@ -11,7 +11,7 @@ Fortran
 
 Recent bug fixes to the LFRic build system have sharpened our understanding of how to build Fortran source and how dependencies between them work.
 
-The first thing to note is that common practice among Fortran compilers is to use file extension to indicate whether a source file needs preprocessing. Uppercase `.F90` indicates it does, lowercase `.f90` indicates it doesn't.
+The first thing to note is that common practice among Fortran compilers is to use file extension to indicate whether a source file needs preprocessing. Uppercase ``.F90`` indicates it does, lowercase ``.f90`` indicates it doesn't.
 
 The only dependency implied by compilation is of source file to object file. This is a one-to-one transformation where one source file generates one object file.
 
@@ -95,7 +95,7 @@ It is also necessary for this automatic source generation process to be bypassed
 pFUnit
 ======
 
-Our unit testing framework, (pFUnit)[https://github.com/Goddard-Fortran-Ecosystem/pFUnit] Is mostly a preprocessor stage. It takes a `.pf` source file and produces a `.F90` source file.
+Our unit testing framework, (pFUnit)[https://github.com/Goddard-Fortran-Ecosystem/pFUnit] Is mostly a preprocessor stage. It takes a ``.pf`` source file and produces a ``.F90`` source file.
 
 In order to create the test driver a specially formatted include file must be generated which may be included
 by the driver source.
