@@ -1,6 +1,8 @@
 While the LFRic build system is a useful start for understanding how to build Fortran programs and in particular all the special source generation used it is a working system with all the complication and imperfections involved. This page is an attempt to provide more concise directions. Hopefully it can be used
 in conjunction with the LFRic build system to aid understanding.
 
+.. contents
+
 Examples are given in a pseudocode based on Makefile syntax. These will not work as makefiles but they should
 provide a concise summary.
 
@@ -61,3 +63,9 @@ A Makefile fragment to illustrate this::
 
     config-meta.json config_namelists.txt: config-meta.conf
         rose_picker $< -directory $(OUTPUT_DIR) -include_dirs $(COMMON_META_DIR)
+
+PSYclone
+========
+
+The heart of the LFRic project. PSyclone uses a set of instructions to mutates science code for performance. This involves adding OpenMP or OpenACC directives to give thread parallelism or GPU offload. It also involves interposing MPI to provide process parallelism. Plus many other potential optimisations, for instance cache-blocking of loops.
+
