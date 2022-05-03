@@ -14,7 +14,7 @@ ACTION 1
 
 # Present Project Phase
 
-The work to build the UM is now on master. Link to follow.
+The work to build the UM is now on master: [Basic UM config](https://github.com/bblay/fab/blob/lfric/run_configs/um/build_um.py)
 
 Work is now progressing on to LFRic. Good work is being made through the various more elaborate build steps required.
 
