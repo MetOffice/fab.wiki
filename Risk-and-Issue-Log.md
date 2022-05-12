@@ -3,6 +3,8 @@ Unless stated all risks and issues are owned by the Project Manager.
 
 Guidance for RAG status assessment (as per NGMS definitions) when required
 
+Add: category, risk owner, due/review date, in cause/effect/consequence
+
 Issues:
 * Green = Urgency and impact scored < medium
 * Amber = Urgency or impact scored medium
