@@ -9,6 +9,10 @@
   * [Highlight Report](https://github.com/metomi/fab/wiki/Phase-3-Highlight-Report)
   * [Technical Report](https://github.com/metomi/fab/wiki/Phase-3-Technical-Report)
 
+### Testing
+
+  * [Incremental Build Scenarios](https://github.com/metomi/fab/wiki/Incremental-Build-Scenarios)
+
 ### Development
 
 * [Development Process](https://github.com/metomi/fab/wiki/Development-Processes)
