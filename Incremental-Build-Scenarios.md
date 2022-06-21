@@ -34,5 +34,5 @@ This page collects a series of scenarios which need to be tested to prove that i
 
 ## C Interoperation
 
-  * Change to `.o` file from C used by Fortran binding causes Fortran to be recompiled.
-  * Change to `.o` file from Fortran used by C binding causes C to be recompiled.
+  * Change to `.o` file from C used by Fortran binding causes Fortran to be recompiled recursively.
+  * Change to `.o` file from Fortran used by C binding causes C to be recompiled recursively.
