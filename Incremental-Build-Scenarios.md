@@ -1,5 +1,7 @@
 This page collects a series of scenarios which need to be tested to prove that incremental building is working correctly.
 
+Where a recursive build is referred to this means that anything for which the changed file is a prerequisite must be rebuilt and then anything for which those prerequisites are a prerequisite and so on. This journey down the dependency tree stops at the point where a rebuild results in no change. Everything below that may be considered unaffected.
+
 ## Basic Fortran
 
   * Change to Fortran module API causes `.o` and `.mod` to be rebuilt and all modules which `use` that API to also be rebuilt, recursively.
