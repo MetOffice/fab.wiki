@@ -10,7 +10,7 @@ Where a recursive build is referred to this means that anything for which the ch
 
 ## Basic C
 
-  * Change to `.h` file causes every `.c` which `#include` that file to be rebuild `.o` file (unless changes are #ifdeffed out). Recurse through `.h` files which `#include` the changed file.
+  * Change to `.h` file causes every `.c` which `#include` that file to be rebuild `.o` file (unless that change is #ifdeffed out). Recurse through `.h` files which `#include` the changed file.
   * Change to `.c` file causes rebuilt of `.o` file.
   * Change to compiler arguments causes all C to be rebuilt.
 
