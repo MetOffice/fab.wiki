@@ -8,7 +8,7 @@ This release of fab includes:
 * custom build steps
 * metrics
 * config as code
-* sensible defaults - minimal user burden
+* sensible defaults - minimal config
 
 This release of fab does not yet include:
 * incremental builds
