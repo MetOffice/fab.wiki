@@ -7,6 +7,8 @@ This release of fab includes:
 * per-file flags
 * custom build steps
 * metrics
+* config as code
+* sensible defaults - minimal user burden
 
 This release of fab does not yet include:
 * incremental builds
