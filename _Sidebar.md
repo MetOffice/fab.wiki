@@ -1,7 +1,7 @@
 ## Navigation
 
 ### Releases
-* [Alpha Release, June 2020](https://github.com/metomi/fab/wiki/Alpha-Release,-June-2020)
+* [0.9 Alpha Release, June 2020](https://github.com/metomi/fab/wiki/Alpha-Release,-June-2020)
 
 ### Progress
 
