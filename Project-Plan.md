@@ -24,11 +24,20 @@ Phases are documented in reverse order to keep newer information at the top.
 Critical path activities will be noted in bold.
 
 ***
-## Phase 7 (dates TBC) Demonstrator Enhancement
+## Phase 8 (from Oct-2022) Version 1 release (TBC)
 
-This phase will improve Fab through implementation requirements with aim of improving it usability with major codes to a beta-version type level. Detailed timing and planning will depend on the outcomes of previous phases.
+Placeholder for pushing from beta to version 1. Planning pending confirmation of resources.
 
-A key outcome will be to identify remaining work required before customer projects would be prepared to implement Fab over existing solutions.
+***
+## Phase 7 (Jul-2022 - Sep-2022) Demonstrator Enhancement
+
+This phase will improve Fab through implementation requirements with aim of improving it usability with major codes, culminating in a beta version. The headline objectives are:
+
+* Incremental build support
+* Prebuild support
+* PSyKAl-lite support
+
+General improvement of the codebase and documentation will address other small items from the project requirements, but not at the expense of the headline objectives. Notably, there will be some trailing of the 'Busby' optimisation (building .mod files first).
 
 ***
 ## Phase 6 (Apr-2022 - Jun-2022) LFRic Demonstrator
