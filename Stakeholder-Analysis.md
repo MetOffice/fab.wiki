@@ -3,7 +3,7 @@
 * Glenn Green (Met Office) - Project Exec
 * Richard Gilham (Met Office) - Project Manager
 * Giorgia Line (Met Office) - Secretary
-* Steve Wardle (Met Office) - Tech Lead
+* Matthew Hambley (Met Office) - Tech Lead
 * Steve Mullerworth (Met Office) - LFRic stakeholder
 * Matt Shin (Met Office) - fcm-make stakeholder
 * Keir Bovis (Met Office) - NGMS stakeholder 
@@ -11,8 +11,7 @@
 ## Project Team
 
 * Richard Gilham (Met Office) - Project Manager
-* Steve Wardle (Met Office) - Tech Lead
-* Matthew Hambley (Met Office) - Project Team member
+* Matthew Hambley (Met Office) - Tech Lead
 * Giorgia Line (Met Office) - Project Team member
 * Byron Blay (Met Office Contractor) - Project Team member
 * David Brown (Met Office Contractor) - Project Team member
