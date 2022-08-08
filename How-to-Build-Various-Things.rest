@@ -43,6 +43,33 @@ This is summarised by the following Makefile fragment::
     module_one.mod: fortran.o
     module_two.mod: fortran.o
 
+Sub-modules: Not What You Think They Are
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+On particular gotcha in building modern Fortran are sub-modules. Everyone, on first seeing them thinks
+"Ah-ha! A scoping trick to break up large module files" and they are wrong. Sub-modules exist purely as
+a work around for shoddy build systems.
+
+When a module is rebuilt the `.mod` file should only be regenerated if the API of the module has changed.
+The build system may use this to understand that things for which the module is a prerequisite only need
+to be rebuilt if the API (module file) has changed. Otherwise it's just implementation changes which will
+be swept up at link time.
+
+Unfortunately some less well implemented build systems use the source file of prerequisites to gate the
+rebuild. Thus every time the implementation changes there is a cascade of rebuilds back to the top level
+program.
+
+Sub-modules fix this problem by moving the implementation out into a separate source file. In the place
+of the implementation a massive pile of interface blocks is added. With all this boilerplate the
+functional effect of sub-modules is to increase the amount of code which has to be maintained to no good
+end.
+
+Unfortunately they are in the standard so we must know how to build them. They way to think of it is that
+program units can have the module as a prerequisite as normal but the sub-modules also have their parent
+module as a prerequisite. The parent module (really its `.mod` file) must be built before the submodules
+can be built. They must be rebuilt if the API expressed in the `.mod` file changes. Changes to the
+submodules do not imply a rebuild of the parent module.
+
 LFRic Configurator
 ==================
 
