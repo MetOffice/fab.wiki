@@ -6,7 +6,7 @@ This release will contain the following.
    * When you rebuild, previously created artefacts are reused.
 * _Prebuilds_
    * Share incremental build artefacts between users.
-   * A new step to grab prebuilds. They can also be copied manually.
+   * A new build step to grab prebuilds. They can also be copied manually.
    *  See _tbd_.
 
 
