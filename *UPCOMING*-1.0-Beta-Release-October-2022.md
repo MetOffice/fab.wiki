@@ -13,7 +13,7 @@ This release will contain the following.
 ### Other developments
 * Fortran call analysis
    * Fab will now detect Fortran dependencies from CALL statements, not just USE statements.
-   * Can greatly reduce use of the `unreferenced_deps` argument to the `Analyse` step.
+   * Can greatly reduce use of the `unreferenced_deps` argument to the `Analyse` step for some projects.
 * [Busby style metrics](https://www.osti.gov/biblio/1393322) for visualising single-file bottlenecks.
 * Two-stage compilation.
    * A potential optimisation to deal with single-file bottlenecks, as described in
