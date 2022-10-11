@@ -1,7 +1,7 @@
 This release will contain the following.
 
 New features:
-* _Incremental builds_ for code analysis and Fortran compilation results.
+* _Incremental builds_ for code analysis and Fortran compilation.
    * When you rebuild, previously created artefacts are reused.
 * _Prebuilds_
    * Sharing incremental build artefacts between users.
