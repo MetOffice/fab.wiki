@@ -24,4 +24,3 @@ This release will contain the following.
 
 ### Limitations
 * Fortran call analysis doesn't detect calls on a single-line if statement.
-   * Undetected dependencies can be added manually using the `unreferenced_deps` argument to the `Analyse` step.
