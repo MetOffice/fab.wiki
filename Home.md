@@ -1,4 +1,4 @@
-Project documentation is maintained in this wiki.
+Project documentation is maintained in this wiki and the latest release is documented [here](https://metomi.github.io/fab/overview.html).
 
 Project Scope
 ~~~~~~~~~
