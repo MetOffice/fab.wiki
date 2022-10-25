@@ -1,7 +1,7 @@
 ## Navigation
 
 ### Releases
-* [0.10 Beta Release, Oct 2022](https://github.com/metomi/fab/wiki/UPCOMING-1.0-Beta-Release-October-2022)
+* [0.10 Beta Release, Oct 2022](https://github.com/metomi/fab/wiki/0.10-Beta-Release-October-2022)
 * [0.9 Alpha Release, June 2022](https://github.com/metomi/fab/wiki/0.9-Alpha-Release,-June-2022)
 
 ### Progress
