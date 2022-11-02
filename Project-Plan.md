@@ -24,9 +24,14 @@ Phases are documented in reverse order to keep newer information at the top.
 Critical path activities will be noted in bold.
 
 ***
-## Phase 8 (from Oct-2022) Version 1 release (TBC)
+## Phase 8 (Oct-2022 to Mar-2023) Version 1 release
 
-Placeholder for pushing from beta to version 1. Planning pending confirmation of resources.
+This phase will refine Fab from beta to vn1.0. Following a full review of the requirements, the following deliverables have been chosen to measure this phase (subject to PjB approval):
+
+* Support for PSyKALite
+* Upgrade to grab step to improve flexibility and support package branch use cases
+* Documented process for deployment & testing Fab on Met Office and other systems
+* Demonstration of Fab using a second compiler (ifort) for key use cases
 
 ***
 ## Phase 7 (Jul-2022 - Sep-2022) Demonstrator Enhancement
