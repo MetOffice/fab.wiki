@@ -4,7 +4,7 @@ This page outlines aspects of repository management including our branching stra
 
 We follow a standard pattern of trunk and branch for development. The definitive history of the source code is maintained on a trunk branch called "master" in the `metomi/fab` repository. Changes are made on branches of this trunk made on the developer's repository clone.
 
-In order to get a development branch merged to trunk a "Pull Request" is raised.
+In order to get a development branch merged to trunk a "Pull Request" is raised. Once the pull request is approved we use a "squash merge" to bring the change to trunk.
 
 ## Version numbering
 
