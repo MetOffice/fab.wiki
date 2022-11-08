@@ -19,6 +19,7 @@
 
 ### Development
 
+* [Repository Management](https://github.com/metomi/fab/wiki/Repository-Management)
 * [Development Process](https://github.com/metomi/fab/wiki/Development-Processes)
 * [Development Environment](https://github.com/metomi/fab/wiki/Development-Environment)
 * [Coding Conventions](https://github.com/metomi/fab/wiki/Coding-Conventions)
