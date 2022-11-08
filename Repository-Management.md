@@ -18,4 +18,4 @@ For releases we follow the standard `major.minor.patch` version numbering scheme
 
 Releases are made from a release branch. This allows continued, uninterupted, development on trunk.
 
-Major and minor releases cause a fresh release branch to be made, picking up the new features added to trunk since the previous major or minor release. Bug fixes are applied to trunk and back ported to the current release branch. Patch releases are then made from that release branch.
+Major and minor releases cause a fresh release branch to be made, picking up the new features added to trunk since the previous major or minor release. Bug fixes are applied to trunk and back ported to the current release branch. Patch releases are then made from that release branch by cherry picking changes onto the branch.
