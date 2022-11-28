@@ -44,6 +44,7 @@
 * [Choosing a Hash Function](https://github.com/metomi/fab/wiki/Choosing-A-Hashing-Function)
 * [DAG Libraries](https://github.com/metomi/fab/wiki/DagLibraries)
 * [Database Connection Test](https://github.com/metomi/fab/wiki/Database-Connection-Test)
+* [Proposal for testing Grab](https://github.com/metomi/fab/wiki/GrabTesting)
 
 ### Management
 
