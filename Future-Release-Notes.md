@@ -15,3 +15,7 @@ no longer work. They will need to be migrated to using `ParserWorkaround` object
 when a version of the parser which is able to parse these files is adopted the user will be made
 aware that their workarounds are no longer necessary. This will be obvious as Fab will fail with
 an error.
+
+## Incremental C Compilation
+
+The C compiler now creates [reusable](https://metomi.github.io/fab/glossary.html#term-Incremental-Build), [shareable](https://metomi.github.io/fab/glossary.html#term-Prebuild) artefacts to speed up subsequent builds.
