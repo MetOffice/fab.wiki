@@ -109,7 +109,7 @@ PSyclone is invoked for each algorithm source with a transformation script and p
 ```mermaid
 flowchart TB
 alg[Algorithm.x90] --> psyclone[Psyclone]
-alg --> krn[Kernel.f90]
+alg --> krn[Kernel.f90 - metadata only]
 krn --> psyclone
 Transformation.py --> psyclone
 Arguments --> psyclone
