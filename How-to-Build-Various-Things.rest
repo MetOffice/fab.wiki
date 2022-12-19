@@ -21,32 +21,10 @@ Where a Fortran source takes advantage of the ``use`` instruction to reference a
 
 The purpose of the module file is to hold the API for the module it represents. It only changes if the API changes, as opposed to the object file which changes every time the implementation changes. Thus the correct dependency is of the object on used module files. That way they object is only rebuilt if the APIs it is calling change.
 
-This is summarised by the following Makefile fragment::
-
-    # The compiler handles the preprocessing (or not) so the recipes are identical however Make needs two
-    # separate rules.
-    #
-    pp_fortran.o: pp_fortran.F90
-        $(FC) $(FFLAGS) -o $@ $<
-
-    fortran.o: fortran.f90
-        $(FC) $(FFLAGS) -o $@ $<
-
-    # Captures the dependency between object files and modules, i.e. which modules the source file references
-    # with a "use" statement.
-    #
-    pp_fortran.o: module_two.mod
-
-    # Instructs make on which modules come with which object files. i.e. If you need a module file these
-    # rules tell you which object file you need to compile.
-    #
-    module_one.mod: fortran.o
-    module_two.mod: fortran.o
-
 Sub-modules: Not What You Think They Are
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-On particular gotcha in building modern Fortran are sub-modules. Everyone, on first seeing them thinks
+One particular gotcha in building modern Fortran are sub-modules. Everyone, on first seeing them thinks
 "Ah-ha! A scoping trick to break up large module files" and they are wrong. Sub-modules exist purely as
 a work around for shoddy build systems.
 
@@ -69,6 +47,31 @@ program units can have the module as a prerequisite as normal but the sub-module
 module as a prerequisite. The parent module (really its `.mod` file) must be built before the submodules
 can be built. They must be rebuilt if the API expressed in the `.mod` file changes. Changes to the
 submodules do not imply a rebuild of the parent module.
+
+Summary of Building Fortran
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Building Fortran source is summarised by the following Makefile fragment::
+
+    # The compiler handles the preprocessing (or not) so the recipes are identical however Make needs two
+    # separate rules.
+    #
+    pp_fortran.o: pp_fortran.F90
+        $(FC) $(FFLAGS) -o $@ $<
+
+    fortran.o: fortran.f90
+        $(FC) $(FFLAGS) -o $@ $<
+
+    # Captures the dependency between object files and modules, i.e. which modules the source file references
+    # with a "use" statement.
+    #
+    pp_fortran.o: module_two.mod
+
+    # Instructs make on which modules come with which object files. i.e. If you need a module file these
+    # rules tell you which object file you need to compile.
+    #
+    module_one.mod: fortran.o
+    module_two.mod: fortran.o
 
 LFRic Configurator
 ==================
