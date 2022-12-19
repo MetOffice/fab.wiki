@@ -119,6 +119,8 @@ The heart of the LFRic project. `PSyclone <https://github.com/stfc/psyclone>`_ u
 
 PSyclone is invoked for each algorithm source with a transformation script and produces a rewritten algorithm source, a PSy (Parallel System layer) source and potentially (unimplemented) rewritten kernel sources. This process depends on the source of the kernels invoked by the algorithm, on the transformation script and on the command-line arguments used at invocation. A change to any of these requires PSyclone to be rerun.
 
+Note that while we are not rewriting kernels a change to the kernel implementation does not require a rebuild, only a change to the kernel metadata held in the same file. Once kernels are being rewritten then a change to any of the kernel source will require a rebuild.
+
 ```mermaid
 flowchart TB
 alg[Algorithm.x90] --> psyclone[Psyclone]
@@ -138,10 +140,13 @@ The reason that command-line arguments must be taken into account is that althou
 
 Make doesn't support command-line dependencies so they have been noted in comments::
 
-    algorithm_psy.f90 algorithm_mutant.f90: algorithm.x90 transformation.py # command line arguments
+    KERNEL_PREREQS=grep _kernel_mod source/algorithm/semi_implicit_timestep_alg_mod.X90 | awk '{print $2}' | sed 's/,$//'
+    algorithm_psy.f90 algorithm_mutant.f90: algorithm.x90 $(addprefix $(KERNEL_DIR), KERNEL_PREREQS) transformation.py # command line arguments
         psyclone -api dynamo0.3 -l all -d $(KERNEL_DIR) -s transformation.py $(CLI_ARGS) -opsy algorithm_psy.f90 -oalg algorithm_mutant.f90 algorithm.x90
 
-Be aware that algorithms may not generate a PSy layer, if they contain no kernel invocations. In this case they will still create a rewritten algorithm layer ass an effective "null operation."
+Note that the mechanism used here to determine kernel prerequisites is clunky and tailored to the way Make files work. In Fab we can do a much better job of identifying exactly which kernels are mentioned within `call invoke(...)` lines and looking them up in the usage statements.
+
+Be aware that algorithms may not generate a PSy layer, if they contain no kernel invocations. In this case they will still create a rewritten algorithm layer as an effective "null operation."
 
 There is a requirement to support a global transformation script which may be overridden by per-algorithm-file scripts.
 
