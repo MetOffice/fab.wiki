@@ -72,6 +72,16 @@ Building Fortran source is summarised by the following Makefile fragment::
     #
     module_one.mod: fortran.o
     module_two.mod: fortran.o
+    
+    # Submodules make everything worse.
+    #
+    interface_smod.o: interface_mod.mod
+    #
+    # But note that although the build dependency is module before submodule it is best to link them
+    # submodule before module.
+    #
+    smod_example: interface_smod.o interface_mod.o smod_example.o
+        $(FC) $(LDFLAGS) $^ -o $@
 
 LFRic Configurator
 ==================
