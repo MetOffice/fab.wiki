@@ -24,12 +24,12 @@
 * [Repository Management](https://github.com/metomi/fab/wiki/Repository-Management)
 * [Development Process](https://github.com/metomi/fab/wiki/Development-Processes)
 * [Development Environment](https://github.com/metomi/fab/wiki/Development-Environment)
+* [Releasing Fab](https://github.com/metomi/fab/wiki/Releasing-Fab)
 * [Coding Conventions](https://github.com/metomi/fab/wiki/Coding-Conventions)
 * [Glossary](https://github.com/metomi/fab/wiki/Glossary)
 * [Concerning the Database](https://github.com/metomi/fab/wiki/Concerning-The-Database)
 * [Unit Test Coverage](https://github.com/metomi/fab/wiki/Unit-Test-Coverage)
 * [Issues With the System Testing Framework](https://github.com/metomi/fab/wiki/Issues-With-the-System-Testing-Framework)
-* [Releasing to PyPI](https://github.com/metomi/fab/wiki/Releasing-to-PyPI)
 
 ### Design
 
