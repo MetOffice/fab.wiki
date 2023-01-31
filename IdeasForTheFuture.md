@@ -1,8 +1,15 @@
 # Ideas for the Future
 
+
 This is some space in which we can jot down our ideas for potential future features. Nothing here is guaranteed to happen but it is good to note down concepts as they occur.
 
-# API Directives
+## Generalised PSyKAl Light
+
+As part of the PSyclone development process Fab supports overriding the output of a PSyclone task with a hand written alternative. This way missing functionality can be prototyped allowing continued progress of the project using PSyclone and a working requirement example for PSyclone developers.
+
+It seems like it should not be difficult to generalise this feature to allow the output of any transformation task to be overridden with an hand written alternative.
+
+## API Directives
 
 The design as it stands allows for a "zero configuration" mode of operation. In this mode Fab just locates all the source in the subtree rooted at the currently selected directory. It then finds any Fortran `program` units or C `int main(int argc, char **argv)` functions. It then recurses through their dependencies to find every object which should be linked to make an executable.
 
