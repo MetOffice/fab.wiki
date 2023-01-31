@@ -1,5 +1,3 @@
-# Releasing Fab
-
 Releases usually come in 3 different levels: Major, minor and patch. These are reflected by the numbers in the version identifier: `x.y.z`.
 
 Major releases change the `x` value and are for API breaking changes.
