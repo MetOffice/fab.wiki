@@ -47,3 +47,13 @@ void a_thing() {
 Obviously names and syntax are up for debate.
 
 One concern is that this is repeating the mistake of the "dependson" comments used by FCM. This is true in so much as it provides additional information not provided by the standard language. However it differs in that it uses the existing recognised means, be they specified or common usage. It is very clear to which tool the information is intended as it is named. Consider OpenMP as an example of where this is already done.
+
+## Zero Configuration
+
+An awful lot can potentially be achieved with no configuration at all. I call this "zero configuration mode."
+
+The idea would be that when invoked without arguments (specifically a configuration file) Fab would operate on the current directory and discover all source in it. If there are any top level program structures (Fortran `program` program units or C `main()` functions then these are used to build executables. Otherwise everything is compiled into a library.
+
+When combined with the API directive concept outlined above multiple libraries and mixtures of executables and libraries could be generated.
+
+One envisaged value of this would be to allow science developers to quickly construct toy codes without even having to think about how to build them. It is not meant to replace the existing configuration driven approach but to augment it.
