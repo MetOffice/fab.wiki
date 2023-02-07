@@ -1,8 +1,8 @@
-= Using Fab at the Met Office
+# Using Fab at the Met Office
 
 There are a number of ways to use Fab on Met Office systems.
 
-== Environment Modules
+## Environment Modules
 
 Modules for releases are available in the "extra software" collection. If you are not already using these you will have to make sure they are available. See the Science IT sharepoint site.
 
@@ -20,3 +20,7 @@ module load fab/0.11.0/python/3.7.0
 ```
 
 The developer environment already includes Python and fParser.
+
+## Conda
+
+I hear rumours of a Conda environment but this is only for Fab. You will still need to load the LFRic development environment modules and mixing Conda and environment modules like this may cause problems. Particularly since Both want to control Python.
