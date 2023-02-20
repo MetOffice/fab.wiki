@@ -60,6 +60,6 @@ The idea would be that when invoked without arguments (specifically a configurat
 
 When combined with the API directive concept outlined above multiple libraries and mixtures of executables and libraries could be generated.
 
-One envisaged value of this would be to allow science developers to quickly construct toy codes without even having to think about how to build them. It is not meant to replace the existing configuration driven approach but to augment it.
+One envisaged value of this would be to allow science developers to quickly construct toy codes without even having to think about how to build them. It is not meant to replace the existing configuration driven approach but to augment it. In fact one potential use is to create a boilerplate configuration as a starting point for further refinement.
 
 This change would require Fab to offer an executable in addition to being invoked as a library.
