@@ -5,6 +5,15 @@ Project Scope
 
 To design and create a build and extract system for the Met Office’s major scientific applications, specifically LFRic and the UM. Fab will provide a robust, portable and flexible workflow solution for these tasks to replace current tooling which is unable to meet LFRic and the UM’s requirements.
 
+Use Cases
+~~~~~~~~~
+
+Known use cases of Fab:
+
+- JULES land surface model: early implementation in parallel running
+- Unified Model (UM): build has been demonstrated. Implementation and parallel running planned for mid-2023
+- LFRic applications: build has been demonstrated. Implementation and parallel running planned for mid-2023
+
 Technical
 ~~~~~~~~~
 
