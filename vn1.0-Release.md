@@ -1,6 +1,23 @@
-This is a placeholder page for the vn1.0 release, once complete.
+# Fab vn1.0
 
-(main content to follow here)
+Fab vn1.0 is the first full release of Fab that implements the majority of key features identified at the start of the project. Briefly, this includes:
+
+* 'Grab' extraction and merge of svn/fcm, git and other sources
+* Build Fortran, C and mixed codebases using common build steps (analyse, preprocess, compile, link).
+* Ability to define novel or arbitrary build steps.
+* Implementation of specific arbitrary build steps such as parsing with the PSyCLONE DSL.
+* Incremental builds, including use of prebuilds
+* Support for the 'Busby optimisation' for more efficent parallel builds of Fortran code
+* Zero configuration builds "just type fab" for entry-level use cases
+
+Fab is written in Python and designed to be accessible but with flexibility and extensibility for advanced users. Although presently focused on Fortran and C, it is designed to be readily updated to target C++ and other compiled langages.
+
+Key links
+* [Documentation](https://metomi.github.io/fab/)
+* [Discussion forum](https://github.com/metomi/fab/discussions)
+* [Release history](https://github.com/metomi/fab/releases)
+
+Additionally, the [wiki](https://github.com/metomi/fab/wiki) provides back history of the reasoning and planning of the project.
 
 ## Comms plan
 
