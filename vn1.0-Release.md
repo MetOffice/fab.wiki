@@ -19,6 +19,8 @@ Key links
 
 Additionally, the [wiki](https://github.com/metomi/fab/wiki) provides back history of the reasoning and planning of the project.
 
+## Known limitations
+
 ## Comms plan
 
 The vn1.0 release marks a significant point in the formal project that has driven the Fab software. At this version, users from outside the project team will be actively sought for the first time. Initially, this will be focused on Met Office and partner organsiations through existing networks. The aim will be to build confidence and use of Fab to permit retirement of existing solutions. It is expected that user feedback will result in further development beyond 1.0. This page will serve as the starting point for user engagement.
