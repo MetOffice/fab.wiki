@@ -12,12 +12,17 @@ Fab vn1.0 is the first full release of Fab that implements the majority of key f
 
 Fab is written in Python and designed to be accessible but with flexibility and extensibility for advanced users. Although presently focused on Fortran and C, it is designed to be readily updated to target C++ and other compiled langages.
 
-Key links
+## Key links
 * [Documentation](https://metomi.github.io/fab/)
 * [Discussion forum](https://github.com/metomi/fab/discussions)
 * [Release history](https://github.com/metomi/fab/releases)
 
 Additionally, the [wiki](https://github.com/metomi/fab/wiki) provides back history of the reasoning and planning of the project.
+
+## Getting Fab
+
+You can get hold of Fab via [conda](https://anaconda.org/conda-forge/sci-fab) or [PyPI](https://pypi.org/project/sci-fab/). **Note it's called 'sci-fab'** as opposed to 'fab' which is unrelated to this project. See also the [docs](https://metomi.github.io/fab/install.html), including specific instructions for [Met Office users](https://metomi.github.io/fab/environment.html#running-fab-at-the-met-office).
+
 
 ## Known limitations
 
