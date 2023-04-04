@@ -8,12 +8,21 @@ Patch releases change the `z` value and are for bug fixes.
 
 Obviously each level of release may also include features from lower levels. So a minor release may also include bug fixes and major releases may include new featues.
 
-## Make a Release
+## Creating a Release
 
-  * Create a release branch
-  * Update the version information
-  * Create a release tag from the branch
-  * Announce the release in the discussion fora
+If this is a new major or minor release it will need a new branch of the form `v#.#`. Patch
+releases are made from the relevant existing branch. If a new branch is made, bump the version
+number on trunk to `v#.#.dev0` which is the next minor release after the new release.
+
+On the release branch, update the version number to `v#.#.#` which is the version you are about
+to release. Then create the release tag with the same name.
+
+Make a package and upload to [PyPI](#releasing-to-pypi). In due course an e-mail will arrive
+from Conda Forge inviting you to create a package for this new version.
+
+Announce the new version in the announcements forum.
+
+Finally, on trunk, update the version information to `v#.#.dev0` which is the next minor release.
 
 ## Releasing to PyPI
 
