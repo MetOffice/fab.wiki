@@ -392,17 +392,20 @@ Possible Future Requirements
 
 Sorted into priority order.
 
-1. Generate code browser during build.
-2. For Fortran, only dependency module files should be considered when
+#. Generate code browser during build.
+#. For Fortran, only dependency module files should be considered when
    determining rebuild. A change to the object file does not affect the
    ABI.
-3. Trigger incremental rebuild from external dependencies.
-4. Integrate with IDEs.
-5. Source generation of Fortran interfaces for `extern "C"` functions and C
+#. Support the use of different compilers for different source trees. How
+   this interacts with incompatible modules needs thought. Requirement
+   from ABOM, consult with them.
+#. Trigger incremental rebuild from external dependencies.
+#. Integrate with IDEs.
+#. Source generation of Fortran interfaces for `extern "C"` functions and C
    header files for `bind(c)` procedures.
-6. Support use through GUIs such as Jupyter notebooks.
-7. Support for C++20 modules.
-8. Support for legacy FCM features
+#. Support use through GUIs such as Jupyter notebooks.
+#. Support for C++20 modules.
+#. Support for legacy FCM features
 
-   1. Interface files
-   2. "Depends on" comments
+   #. Interface files
+   #. "Depends on" comments
