@@ -1,0 +1,4 @@
+Planning Phase 4
+================
+
+The main thrust of phase 4 development is to understand what has been developed in phases 2 and 3 now that our contractors have moved on. This will include polishing that work to get it into a fit state for full deployment.
