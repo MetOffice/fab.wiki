@@ -15,6 +15,8 @@
 * Phase 3
   * [Highlight Report](https://github.com/metomi/fab/wiki/Phase-3-Highlight-Report)
   * [Technical Report](https://github.com/metomi/fab/wiki/Phase-3-Technical-Report)
+* Phase 4
+  * [Planning](https://github.com/MetOffice/fab/wiki/Phase-4-Planning]
 
 ### Testing
 
