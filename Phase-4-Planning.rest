@@ -15,3 +15,14 @@ The other is to complete migrating anything of value from the old unit tests. Th
 Both of these efforts could be performed file-at-a-time by the whole developer community, thus spreading the chance for learning around.
 
 Beyond those simply working on the code is likely to give the best learning opportunities. So further development should be considered part of the process of understanding the code.
+
+Enhanced Testing
+~~~~~~~~~~~~~~~~
+
+Having looked at the existing unit testing it seems to rely over-much on "mocking." I worry that it is testing the implementation rather than the function of the units it is testing.
+
+I think we would be well served by redeveloping the tests, and potentially the units being tested, for better (less implementation dependent) testing. I suspect we are also under covered in our testing so this would be an opportunity to add tests for corner cases, expected failure modes and all that good stuff.
+
+This redevelopment also affords us further opportunity to learn the code base.
+
+Finally there is the vexed question of the system tests. Currently these are largely end-to-end repeats of much of the unit testing. There is value in it since it tests the whole system but can we do better? In particular it would be good to have systems tests which exercised the framework against example build systems. This would require suitable targets which do not currently exist.
