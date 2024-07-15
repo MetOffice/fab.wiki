@@ -35,3 +35,17 @@ Although the basic functionality is present, as specified by the original projec
 Joerg has made some improvements in this area and has others planned.
 
 This activity should include bug fixes so a trawl through the issues list is probably a good place to start.
+
+The Shape of Success
+~~~~~~~~~~~~~~~~~~~~
+
+What would a phase 4 release look like?
+
+It should be suitable for not only building the UM and LFRic Atmosphere models but do so in a production appropriate way.
+
+That is to say:
+
+* Full build of both projects. This includes unit and integration testing for LFRic.
+* Proven support for multiple compilers with easy switching between them.
+* Proven support for incremental builds.
+* Proven support for UM style pre-builds.
