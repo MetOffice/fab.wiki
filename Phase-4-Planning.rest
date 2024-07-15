@@ -26,3 +26,12 @@ I think we would be well served by redeveloping the tests, and potentially the u
 This redevelopment also affords us further opportunity to learn the code base.
 
 Finally there is the vexed question of the system tests. Currently these are largely end-to-end repeats of much of the unit testing. There is value in it since it tests the whole system but can we do better? In particular it would be good to have systems tests which exercised the framework against example build systems. This would require suitable targets which do not currently exist.
+
+Enhanced Functionality
+~~~~~~~~~~~~~~~~~~~~~~
+
+Although the basic functionality is present, as specified by the original project, there is still a lot missing. Some "nice to have features" and a whole lot of usability and finesse. Often the way features are currently implemented is clunky and incomplete. e.g. assumptions about the compiler in use.
+
+Joerg has made some improvements in this area and has others planned.
+
+This activity should include bug fixes so a trawl through the issues list is probably a good place to start.
