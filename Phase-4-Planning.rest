@@ -2,3 +2,16 @@ Planning Phase 4
 ================
 
 The main thrust of phase 4 development is to understand what has been developed in phases 2 and 3 now that our contractors have moved on. This will include polishing that work to get it into a fit state for full deployment.
+
+Understanding the Code
+~~~~~~~~~~~~~~~~~~~~~~
+
+First order of business is to gain a better understanding of where we stand. This will require examining and comprehending every source file. I see two practical ways to approach this.
+
+The first is to complete the job of type hinting everything. So far it has only been done piecemeal. In order to gain full benefit from static style analysis it is needed everywhere.
+
+The other is to complete migrating anything of value from the old unit tests. This has the added advantage of tidying up dead code.
+
+Both of these efforts could be performed file-at-a-time by the whole developer community, thus spreading the chance for learning around.
+
+Beyond those simply working on the code is likely to give the best learning opportunities. So further development should be considered part of the process of understanding the code.
