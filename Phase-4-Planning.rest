@@ -32,7 +32,20 @@ Enhanced Functionality
 
 Although the basic functionality is present, as specified by the original project, there is still a lot missing. Some "nice to have features" and a whole lot of usability and finesse. Often the way features are currently implemented is clunky and incomplete. e.g. assumptions about the compiler in use.
 
-Joerg has made some improvements in this area and has others planned.
+Activities planned by BOM (high-level overview):
+
+- Support site-specific configurations.
+
+- Support compiler version (as integer tuples that can be compared, not just as strings. E.g.: ``(1,2,3) < (1,4)`` etc).
+
+- Support MPI: a BuildConfig will specify if it's MPI or not, and if no explicit compiler is chosen, it will pick a compiler and linker that supports MPI or not)
+- Same for OpenMP. While (afaik) all compiler support OpenMP, the BuildConfig will specify if it should be used with or without OpenMP, and then the compiler object will automatically add in the compiler-specific option for OpenMP. A BuildConfig then only needs to specify if OpenMP is required or not.
+- Better support for compiler wrappers: e.g. `mpif90` might be a wrapper around `ifort`, so both compilers should use the same flags.
+- Push linker-details into the site-specific configuration - a Fab application script would only specify the name of the libraries requested. E.g. an app might be linked with ``["xios", "netcdf"]``, which will then get translated to the site-specific list of ``-L`` and ``-l`` options automatically (based on the chosen compiler).
+- Improved support for compiler flags. Flags can grouped into `modes` ('fast-debug', 'release', ...), and the BuildConfig will specify which `mode` to use. A site-specific config can modify the pre-set flags for each compiler for each mode, define new modes (e.g. 'tau-profile'). Flag settings can be defined to be path-specific (add/remove options for certain directories or files), and also compiler-version specific. In the end, we (likely) should be able to (say) to disable OpenMP for file `X/Y/Z` when the intel compiler version is between this and that.
+- Using an object-oriented framework to make it easy for applications to re-use existing code, and modify settings. For example, if you want to apply different PSyclone optimisation scripts, you would inherit from the (say) gunghu fab build, and only re-define the function that determines which script is to be used.
+- Most settings will be command-line driven, which will hopefully avoid the nested include logic in existing cylc build scripts. Example: ``$LFRIC_CORE/build.sh ./fab_lfric_atm.py --compiler intel-classic --mode fast-debug --site NCI --platform gadi --mpi --openmp``. The ``--compiler`` flag will automatically select the whole suite, in this example ifort/icc, without the need to specify explicitly the compilers and linker (though this can be overwritten, allowing you to use a different say C compiler). We will likely support the traditional, environment variables based way of selecting compilers, but imho this makes the code way harder to understand (my preferred solution would be to use ``... -cc "$CC" -cflags "$CFLAGS" etc - this makes it at least for a novice clear where the settings, that are often set in a module, come from).
+
 
 This activity should include bug fixes so a trawl through the issues list is probably a good place to start.
 
