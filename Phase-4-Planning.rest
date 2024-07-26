@@ -73,10 +73,12 @@ Our next steps then are:
 - Using an object-oriented framework
     OO makes it easy for applications to re-use existing code, and modify settings. For example, if you want to apply different PSyclone optimisation scripts, you would inherit from the (say) gunghu fab build, and only re-define the function that determines which script is to be used.
 - Most settings will be command-line driven
-    This will hopefully avoid the nested include logic in existing cylc build scripts. Example: ``$LFRIC_CORE/build.sh ./fab_lfric_atm.py --compiler intel-classic --mode fast-debug --site NCI --platform gadi --mpi --openmp``. The ``--compiler`` flag will automatically select the whole suite, in this example ifort/icc, without the need to specify explicitly the compilers and linker (though this can be overwritten, allowing you to use a different say C compiler). We will likely support the traditional, environment variables based way of selecting compilers, but imho this makes the code way harder to understand (my preferred solution would be to use ``... -cc "$CC" -cflags "$CFLAGS" etc - this makes it at least for a novice clear where the settings, that are often set in a module, come from).
+    This will hopefully avoid the nested include logic in existing cylc build scripts. Example: ``$LFRIC_CORE/build.sh ./fab_lfric_atm.py --compiler intel-classic --mode fast-debug --site NCI --platform gadi --mpi --openmp``. The ``--compiler`` flag will automatically select the whole suite, in this example ifort/icc, without the need to specify explicitly the compilers and linker (though this can be overwritten, allowing you to use a different say C compiler). We will likely support the traditional, environment variables based way of selecting compilers, but imho this makes the code way harder to understand (my preferred solution would be to use ``... -cc "$CC" -cflags "$CFLAGS"`` etc - this makes it at least for a novice clear where the settings, that are often set in a module, come from).
 
 - Known/important bug fixes:
-    - Fix library issue
+    We'll add the bugs that we intend to fix here:
+
+    - Fix library issue (https://github.com/MetOffice/fab/issues/310)
 
 
 This activity should include bug fixes so a trawl through the issues list is probably a good place to start.
