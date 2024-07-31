@@ -8,7 +8,7 @@ Understanding the Code
 
 First order of business is to gain a better understanding of where we stand. This will require examining and comprehending every source file. I see two practical ways to approach this.
 
-The first is to complete the job of type hinting everything. So far it has only been done piecemeal. In order to gain full benefit from static style analysis it is needed everywhere.
+The first is to complete the job of type hinting everything. So far it has only been done piecemeal. In order to gain full benefit from static type analysis it is needed everywhere.
 
 The other is to complete migrating anything of value from the old unit tests. This has the added advantage of tidying up dead code.
 
