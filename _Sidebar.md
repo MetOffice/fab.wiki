@@ -6,6 +6,8 @@
 * [0.11 Beta Release, Jan 2023](https://github.com/MetOffice/fab/wiki/0.11-Beta-Release-January-2023)
 * [0.10 Beta Release, Oct 2022](https://github.com/MetOffice/fab/wiki/0.10-Beta-Release-October-2022)
 * [0.9 Alpha Release, June 2022](https://github.com/MetOffice/fab/wiki/0.9-Alpha-Release,-June-2022)
+* 2.0, July 2025
+* 2.1, August 2025
 
 ### Progress
 
@@ -60,3 +62,6 @@
 * [Tech Meeting Minutes](https://github.com/MetOffice/fab/wiki/Tech-Meeting-Minutes)
   * [Tech Meeting 15th April 2020](https://github.com/MetOffice/fab/wiki/Tech-Meeting-15Apr2020)
   * [Project Board Meeting 7th August 2020](FAB-Project-Board--Agenda-Minutes---August-2020)
+* Stand-Up Meetings
+  * [2025‐07‐17](https://github.com/MetOffice/fab/wiki/Standup-summary:-2025‐07‐17)
+  * [2025‐07‐24](https://github.com/MetOffice/fab/wiki/Standup-summary:-2025‐07‐24)
