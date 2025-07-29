@@ -1,4 +1,4 @@
-Project documentation is maintained in this wiki and the latest release is documented at https://metomi.github.io/fab/overview.html.
+Project documentation is maintained in this wiki and the latest release is documented at https://metoffice.github.io/fab/.
 
 Project Scope
 ~~~~~~~~~
@@ -11,8 +11,8 @@ Use Cases
 Known use cases of Fab:
 
 - JULES land surface model: early implementation in parallel running
-- Unified Model (UM): build has been demonstrated. Implementation and parallel running planned for mid-2023
-- LFRic applications: build has been demonstrated. Implementation and parallel running planned for mid-2023
+- Unified Model (UM): build has been demonstrated. Implementation and parallel running planned for late-2025
+- LFRic applications: build has been demonstrated. Implementation and parallel running planned for late-2025
 
 Technical
 ~~~~~~~~~
