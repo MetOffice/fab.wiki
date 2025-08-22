@@ -83,5 +83,22 @@ versus:
 Steve says:
   > I think the latter (i.e. not using escapes) is more common
 
+## Importing Library Code
 
+Wherever possible wildcard imports should be avoided:
 
+    import thing
+    import thing.*
+    from thing import *
+
+They risk causing unexpected name collisions and are generally imprecise.
+
+By comparison limited imports are very explicit about what is in use meaning the code viewer is never left wondering where a particular symbol is coming from:
+
+    from thing import SomeClass, some_function
+
+Imports should be formed into three optional groups: System, Library and Application. They should be presented in that order.
+
+System imports are those from the standard library. Next are those from 3rd party libraries. Finally are those from our own application code.
+
+Within these groups the imports should be sorted alphabetically by module.
