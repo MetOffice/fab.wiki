@@ -102,3 +102,9 @@ Imports should be formed into three optional groups: System, Library and Applica
 System imports are those from the standard library. Next are those from 3rd party libraries. Finally are those from our own application code.
 
 Within these groups the imports should be sorted alphabetically by module.
+
+## Quoting Strings
+
+There is no guidance given by PEP8 regarding which of the two quote marks should be used and in what circumstances.
+
+The general approach is double quotes around natural language strings such as log messages and doc-strings, and single quotes around "mechanical" strings such as dictionary keys.
