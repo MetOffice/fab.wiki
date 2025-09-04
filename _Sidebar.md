@@ -66,3 +66,4 @@
   * [2025‐07‐17](https://github.com/MetOffice/fab/wiki/Standup-summary:-2025‐07‐17)
   * [2025‐07‐24](https://github.com/MetOffice/fab/wiki/Standup-summary:-2025‐07‐24)
   * [2025-08-21](https://github.com/MetOffice/fab/wiki/Standup-summary:-2025%E2%80%9008%E2%80%9021)
+  * [2025-09-04](https://github.com/MetOffice/fab/wiki/Standup-summary:-2025%E2%80%9009%E2%80%9004)
