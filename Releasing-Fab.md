@@ -28,13 +28,11 @@ Finally, on trunk, update the version information to `v#.#.dev0` which is the ne
 
 In order to create the release you will need the following Python packages installed:
 
-  * setuptools
-  * wheel
+  * build
   * twine
+  * wheel
 
-Change into a working copy and check out the relevant revision.
+Change into a working copy and switch to the relevant tag.
 
-To create the package use `python setup.py sdist bdist_wheel`. This will create `dist` which contains both a tar-ball and a "wheel" archive.
-
-Use `python -m twine upload dist/*` to have these distribution files sent to PyPI.
+Use `python -m build --sdist --wheel` to build the distribution files. Then use `python -m twine upload dist/*` to have these distribution files sent to PyPI.
 
