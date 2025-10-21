@@ -103,8 +103,23 @@ System imports are those from the standard library. Next are those from 3rd part
 
 Within these groups the imports should be sorted alphabetically by module.
 
+### Importing for applications
+For an application, a special submodule `fab.api` has been provided. An application should import any required Fab function or class from this
+`fab.api` submodule, and not from the full path. This approach allows refactoring/moving of files within Fab, without affecting any user code. For 
+example:
+
+    from fab.api import ToolBox
+
+### Internal Import in Fab
+Use the full path to the actual file to import any modules. Do not use a `__init__.py` file, since this is very prone to introducing circular dependency (if too many symbols are imported in `__init__.py`. For example:
+
+    from fab.tools.tool_box import ToolBox
+
+Using the `fab.api` way of importing can result easily result in circular dependencies and must therefore not be used within Fab.
+
 ## Quoting Strings
 
 There is no guidance given by PEP8 regarding which of the two quote marks should be used and in what circumstances.
 
 The general approach is double quotes around natural language strings such as log messages and doc-strings, and single quotes around "mechanical" strings such as dictionary keys.
+
